@@ -1,0 +1,1003 @@
+Order_ID,Order_Date,Product,Category,Quantity,Sales,Discount,Profit,Region,Customer
+ORD0001,2025-04-22,Notebook,Stationery,2,16.0,0.0,3.51,North,Customer_041
+ORD0002,2025-01-04,Keyboard,Electronics,4,171.0,0.05,49.57,East,Customer_217
+ORD0003,2025-12-16,Coffee Maker,Appliances,4,361.0,0.05,146.51,East,Customer_089
+ORD0004,2025-11-27,Pen Set,Stationery,1,5.7,0.05,1.24,North,Customer_193
+ORD0005,2025-11-14,Office Chair,Furniture,4,720.0,0.0,135.47,East,Customer_031
+ORD0006,2025-12-16,Notebook,Stationery,3,20.4,0.15,6.75,West,Customer_202
+ORD0007,2025-04-05,Water Bottle,Accessories,5,90.0,0.0,20.36,North,Customer_133
+ORD0008,2025-06-01,Headphones,Electronics,4,304.0,0.05,58.94,North,Customer_064
+ORD0009,2025-11-07,Notebook,Stationery,4,30.4,0.05,8.71,East,Customer_229
+ORD0010,2025-05-17,Coffee Maker,Appliances,4,361.0,0.05,80.17,West,Customer_056
+ORD0011,2025-09-04,Coffee Maker,Appliances,4,323.0,0.15,96.67,East,Customer_189
+ORD0012,2025-08-31,Pen Set,Stationery,4,24.0,0.0,10.43,East,Customer_037
+ORD0013,2025-01-31,Office Chair,Furniture,4,720.0,,199.58,East,Customer_198
+ORD0014,2025-02-09,Keyboard,Electronics,5,191.25,0.15,69.74,North,Customer_179
+ORD0015,2025-08-17,Pen Set,Stationery,4,24.0,0.0,4.41,West,Customer_043
+ORD0016,2025-02-05,Pen Set,Stationery,2,12.0,0.0,2.25,East,Customer_223
+ORD0017,2025-08-11,Headphones,Electronics,3,228.0,0.05,61.55,West,Customer_151
+ORD0018,2025-01-06,Desk,Furniture,5,1100.0,0.0,215.87,West,Customer_119
+ORD0019,2025-11-18,Office Chair,Furniture,2,360.0,0.0,90.96,North,Customer_096
+ORD0020,2025-08-08,Smartphone,Electronics,5,1680.0,0.2,640.19,North,Customer_055
+ORD0021,2025-03-16,Pen Set,Stationery,2,11.4,0.05,5.08,South,Customer_145
+ORD0022,2025-01-04,Blender,Appliances,2,119.0,0.15,35.22,West,Customer_219
+ORD0023,2025-12-01,Desk,Furniture,1,198.0,0.1,52.93,East,Customer_031
+ORD0024,2025-05-14,Smartphone,Electronics,5,1890.0,0.1,555.96,South,Customer_220
+ORD0025,2025-04-28,Blender,Appliances,2,112.0,0.2,48.94,North,Customer_161
+ORD0026,2025-04-04,Office Chair,Furniture,1,144.0,0.2,35.55,North,Customer_077
+ORD0027,2025-03-03,Laptop,Electronics,1,650.0,0.0,178.34,South,Customer_238
+ORD0028,2025-07-13,Blender,Appliances,4,252.0,0.1,58.43,South,Customer_141
+ORD0029,2025-12-01,Water Bottle,Accessories,1,18.0,0.0,3.88,North,Customer_088
+ORD0030,2025-07-22,Desk,Furniture,1,220.0,0.0,61.57,South,Customer_199
+ORD0031,2025-01-26,Blender,Appliances,5,332.5,0.05,100.38,North,Customer_049
+ORD0032,2025-06-22,Backpack,Accessories,1,33.25,0.05,14.83,East,Customer_099
+ORD0033,2025-10-27,Laptop,Electronics,2,1170.0,0.1,368.41,North,Customer_026
+ORD0034,2025-05-13,Coffee Maker,Appliances,2,180.5,0.05,79.98,South,Customer_153
+ORD0035,2025-11-22,Coffee Maker,Appliances,4,380.0,0.0,116.97,East,Customer_044
+ORD0036,2025-04-28,Water Bottle,Accessories,4,64.8,0.1,15.78,South,Customer_046
+ORD0037,2025-11-20,Blender,Appliances,2,126.0,0.1,38.97,North,Customer_151
+ORD0038,2025-10-02,Blender,Appliances,3,210.0,0.0,57.79,West,Customer_143
+ORD0039,2025-07-31,Headphones,Electronics,1,72.0,0.1,25.01,West,Customer_021
+ORD0040,2025-08-13,Blender,Appliances,5,332.5,0.05,140.52,North,Customer_196
+ORD0041,2025-01-20,Notebook,Stationery,5,40.0,0.0,14.68,East,Customer_156
+ORD0042,2025-04-23,Keyboard,Electronics,3,128.25,0.05,54.61,South,Customer_146
+ORD0043,2025-05-20,Backpack,Accessories,2,70.0,0.0,23.68,North,Customer_094
+ORD0044,2025-02-16,Headphones,Electronics,3,240.0,0.0,52.31,East,Customer_141
+ORD0045,2025-01-01,Office Chair,Furniture,1,171.0,0.05,65.1,West,Customer_084
+ORD0046,2025-03-31,Headphones,Electronics,4,320.0,0.0,73.52,West,Customer_120
+ORD0047,2025-05-22,Notebook,Stationery,5,36.0,0.1,6.95,East,Customer_150
+ORD0048,2025-11-16,Office Chair,Furniture,5,765.0,0.15,297.14,North,Customer_015
+ORD0049,2025-02-07,Backpack,Accessories,2,70.0,0.0,24.68,South,Customer_072
+ORD0050,2025-10-20,Notebook,Stationery,1,8.0,0.0,1.91,South,Customer_152
+ORD0051,2025-05-19,Smartphone,Electronics,3,1071.0,0.15,287.79,North,Customer_146
+ORD0052,2025-12-22,Keyboard,Electronics,3,121.5,0.1,39.85,South,Customer_069
+ORD0053,2025-11-29,Backpack,Accessories,1,31.5,0.1,6.84,East,Customer_149
+ORD0054,2025-09-16,Blender,Appliances,1,70.0,0.0,25.6,East,Customer_220
+ORD0055,2025-06-10,Smartphone,Electronics,3,1260.0,0.0,434.01,North,Customer_185
+ORD0056,2025-06-27,Water Bottle,Accessories,1,14.4,0.2,5.95,North,Customer_146
+ORD0057,2025-01-10,Backpack,Accessories,3,99.75,0.05,32.88,North,Customer_241
+ORD0058,2025-09-18,Water Bottle,Accessories,3,43.2,0.2,17.94,,Customer_068
+ORD0059,2025-05-18,Office Chair,Furniture,2,360.0,0.0,73.98,North,Customer_238
+ORD0060,2025-06-21,Smartphone,Electronics,4,1680.0,0.0,350.4,East,Customer_073
+ORD0061,2025-01-13,Keyboard,Electronics,1,45.0,0.0,15.94,West,Customer_013
+ORD0062,2025-06-17,Blender,Appliances,1,59.5,0.15,16.02,West,Customer_027
+ORD0063,2025-05-10,Blender,Appliances,5,350.0,0.0,101.48,East,Customer_246
+ORD0064,2025-03-25,Notebook,Stationery,4,32.0,0.0,11.52,South,Customer_130
+ORD0065,2025-11-17,Blender,Appliances,4,252.0,0.1,75.45,South,Customer_215
+ORD0066,2025-11-15,Pen Set,Stationery,4,24.0,0.0,7.16,West,Customer_197
+ORD0067,2025-04-11,Headphones,Electronics,5,360.0,0.1,88.63,East,Customer_208
+ORD0068,2025-11-25,Laptop,Electronics,2,1300.0,0.0,426.92,West,Customer_012
+ORD0069,2025-09-30,Keyboard,Electronics,1,45.0,0.0,8.33,East,Customer_144
+ORD0070,2025-09-22,Smartphone,Electronics,5,2100.0,0.0,392.65,South,Customer_005
+ORD0071,2025-02-07,Pen Set,Stationery,4,20.4,0.15,6.21,North,Customer_030
+ORD0072,2025-04-04,Keyboard,Electronics,5,225.0,0.0,85.63,West,Customer_231
+ORD0073,2025-04-05,Smartphone,Electronics,1,378.0,0.1,118.37,West,Customer_226
+ORD0074,2025-11-01,Desk,Furniture,5,1100.0,0.0,404.97,South,Customer_237
+ORD0075,2025-03-10,Desk,Furniture,2,418.0,0.05,149.01,North,Customer_201
+ORD0076,2025-11-14,Water Bottle,Accessories,1,18.0,0.0,6.17,East,Customer_154
+ORD0077,2025-08-24,Keyboard,Electronics,4,153.0,0.15,62.17,South,Customer_171
+ORD0078,2025-11-30,Desk,Furniture,4,748.0,0.15,294.49,East,Customer_049
+ORD0079,2025-05-17,Smartphone,Electronics,2,798.0,0.05,223.8,South,Customer_216
+ORD0080,2025-03-17,Water Bottle,Accessories,2,30.6,0.15,7.11,West,Customer_007
+ORD0081,2025-02-04,Blender,Appliances,4,238.0,0.15,86.37,East,Customer_066
+ORD0082,2025-01-01,Smartphone,Electronics,3,1134.0,0.1,404.33,West,Customer_210
+ORD0083,2025-10-23,Water Bottle,Accessories,2,30.6,0.15,12.68,South,Customer_033
+ORD0084,2025-11-16,Keyboard,Electronics,4,162.0,0.1,66.81,West,Customer_054
+ORD0085,2025-03-01,Pen Set,Stationery,5,30.0,0.0,5.78,South,Customer_025
+ORD0086,2025-11-16,Notebook,Stationery,5,38.0,0.05,16.4,South,Customer_196
+ORD0087,2025-12-15,Blender,Appliances,1,70.0,0.0,29.99,West,Customer_032
+ORD0088,2025-11-24,Backpack,Accessories,4,140.0,0.0,43.87,South,Customer_221
+ORD0089,2025-09-24,Pen Set,Stationery,4,20.4,0.15,9.18,East,Customer_130
+ORD0090,2025-12-27,Office Chair,Furniture,4,684.0,0.05,236.43,North,Customer_211
+ORD0091,2025-08-17,Smartphone,Electronics,2,798.0,0.05,346.57,East,Customer_178
+ORD0092,2025-09-27,Office Chair,Furniture,5,810.0,0.1,299.47,East,Customer_083
+ORD0093,2025-11-12,Pen Set,Stationery,1,6.0,0.0,2.5,South,Customer_238
+ORD0094,2025-10-13,Water Bottle,Accessories,3,54.0,0.0,14.22,North,Customer_004
+ORD0095,2025-10-18,Backpack,Accessories,4,112.0,0.2,25.79,East,Customer_124
+ORD0096,2025-08-01,Blender,Appliances,4,280.0,0.0,76.43,South,Customer_231
+ORD0097,2025-06-14,Blender,Appliances,2,140.0,0.0,29.49,South,Customer_227
+ORD0098,2025-01-05,Blender,Appliances,3,199.5,0.05,45.2,North,Customer_086
+ORD0099,2025-12-05,Backpack,Accessories,5,175.0,0.0,59.09,East,Customer_149
+ORD0100,2025-03-19,Laptop,Electronics,5,2925.0,0.1,1207.97,East,Customer_133
+ORD0101,2025-03-03,Backpack,Accessories,1,35.0,0.0,7.87,North,Customer_213
+ORD0102,2025-05-12,Notebook,Stationery,5,34.0,0.15,6.49,West,Customer_209
+ORD0103,2025-03-30,,Accessories,3,105.0,0.0,28.93,North,Customer_052
+ORD0104,2025-08-25,Pen Set,Stationery,5,28.5,0.05,11.67,West,Customer_112
+ORD0105,2025-02-11,Laptop,Electronics,4,2340.0,0.1,540.81,North,Customer_180
+ORD0106,2025-03-30,Blender,Appliances,5,332.5,0.05,79.15,North,Customer_113
+ORD0107,2025-10-23,Pen Set,Stationery,1,6.0,0.0,1.63,North,Customer_129
+ORD0108,2025-11-24,Pen Set,Stationery,2,11.4,0.05,4.35,South,Customer_242
+ORD0109,2025-10-22,Coffee Maker,Appliances,2,190.0,0.0,45.43,West,Customer_203
+ORD0110,2025-04-14,Headphones,Electronics,2,152.0,0.05,49.93,North,Customer_079
+ORD0111,2025-01-14,Laptop,Electronics,1,650.0,0.0,201.52,East,Customer_069
+ORD0112,2025-10-15,Pen Set,Stationery,4,22.8,0.05,6.07,North,Customer_200
+ORD0113,2025-06-28,Headphones,Electronics,1,72.0,0.1,19.59,East,Customer_152
+ORD0114,2025-05-05,Headphones,Electronics,3,240.0,0.0,46.02,North,Customer_232
+ORD0115,2025-12-19,Laptop,Electronics,2,1235.0,0.05,225.1,West,Customer_143
+ORD0116,2025-01-23,Coffee Maker,Appliances,3,256.5,0.1,102.6,East,Customer_186
+ORD0117,2025-03-04,Office Chair,Furniture,5,855.0,0.05,193.02,West,Customer_064
+ORD0118,2025-05-23,Water Bottle,Accessories,2,36.0,0.0,15.4,West,Customer_081
+ORD0119,2025-06-02,Notebook,Stationery,1,6.4,0.2,1.73,East,Customer_049
+ORD0120,2025-05-25,Water Bottle,Accessories,4,64.8,0.1,15.61,North,Customer_217
+ORD0121,2025-08-13,Backpack,Accessories,2,66.5,0.05,13.84,South,Customer_149
+ORD0122,2025-11-05,Blender,Appliances,4,280.0,0.0,51.91,South,Customer_013
+ORD0123,2025-04-14,Notebook,Stationery,5,34.0,0.15,10.52,West,Customer_124
+ORD0124,2025-04-14,Backpack,Accessories,2,70.0,0.0,25.11,West,Customer_146
+ORD0125,2025-02-08,Pen Set,Stationery,1,5.7,0.05,1.9,West,Customer_250
+ORD0126,2025-07-17,Blender,Appliances,1,70.0,0.0,26.33,West,Customer_213
+ORD0127,2025-05-14,Smartphone,Electronics,4,1680.0,0.0,353.69,West,Customer_149
+ORD0128,2025-03-08,Laptop,Electronics,3,1755.0,0.1,639.58,East,Customer_241
+ORD0129,2025-06-28,Notebook,Stationery,4,27.2,0.15,10.39,North,Customer_149
+ORD0130,2025-02-11,Notebook,Stationery,4,32.0,0.0,11.63,South,Customer_235
+ORD0131,2025-01-15,Pen Set,Stationery,1,5.1,0.15,2.24,South,Customer_002
+ORD0132,2025-04-21,Office Chair,Furniture,5,810.0,0.1,344.41,South,Customer_095
+ORD0133,2025-06-06,Headphones,Electronics,3,240.0,0.0,85.81,South,Customer_171
+ORD0134,2025-10-16,Blender,Appliances,5,332.5,0.05,103.99,East,Customer_118
+ORD0135,2025-08-19,Pen Set,Stationery,3,18.0,0.0,7.64,West,Customer_111
+ORD0136,2025-06-06,Desk,Furniture,1,198.0,0.1,80.54,South,Customer_186
+ORD0137,2025-02-07,Coffee Maker,Appliances,1,85.5,0.1,18.13,West,Customer_104
+ORD0138,2025-04-07,Headphones,Electronics,3,228.0,0.05,53.35,East,Customer_217
+ORD0139,2025-10-16,Laptop,Electronics,2,1170.0,0.1,269.0,East,Customer_155
+ORD0140,2025-09-11,Headphones,Electronics,2,152.0,0.05,36.23,West,Customer_164
+ORD0141,2025-07-15,Office Chair,Furniture,2,324.0,0.1,142.71,North,Customer_206
+ORD0142,2025-03-27,Headphones,Electronics,1,64.0,0.2,22.44,East,Customer_144
+ORD0143,2025-11-18,Laptop,Electronics,3,1657.5,0.15,535.4,East,Customer_101
+ORD0144,2025-01-10,Office Chair,Furniture,2,342.0,0.05,112.48,West,Customer_138
+ORD0145,2025-01-05,Water Bottle,Accessories,3,54.0,0.0,14.63,South,Customer_232
+ORD0146,2025-05-03,Notebook,Stationery,5,40.0,0.0,16.2,West,Customer_057
+ORD0147,2025-11-26,Notebook,Stationery,5,40.0,0.0,11.65,West,Customer_221
+ORD0148,2025-12-19,Coffee Maker,Appliances,3,285.0,0.0,83.62,East,Customer_244
+ORD0149,2025-04-28,Backpack,Accessories,4,140.0,0.0,44.61,South,Customer_082
+ORD0150,2025-10-21,Water Bottle,Accessories,3,54.0,0.0,12.27,North,Customer_063
+ORD0151,2025-06-08,Water Bottle,Accessories,3,54.0,0.0,19.43,South,Customer_058
+ORD0152,2025-10-30,Blender,Appliances,5,315.0,0.1,97.76,West,Customer_173
+ORD0153,2025-08-16,Headphones,Electronics,4,320.0,0.0,80.45,North,Customer_146
+ORD0154,2025-12-31,Notebook,Stationery,4,32.0,0.0,7.48,East,Customer_203
+ORD0155,2025-08-04,Laptop,Electronics,1,552.5,0.15,152.77,North,Customer_198
+ORD0156,2025-07-03,Keyboard,Electronics,4,171.0,0.05,68.72,East,Customer_198
+ORD0157,2025-01-15,Keyboard,Electronics,4,171.0,0.05,50.55,West,Customer_069
+ORD0158,2025-06-06,Office Chair,Furniture,1,171.0,0.05,31.72,East,Customer_205
+ORD0159,2025-05-16,Notebook,Stationery,3,24.0,0.0,5.41,North,Customer_198
+ORD0160,2025-09-18,Notebook,Stationery,1,6.8,0.15,1.62,East,Customer_170
+ORD0161,2025-06-06,Coffee Maker,Appliances,3,270.75,0.05,58.04,North,Customer_064
+ORD0162,2025-02-16,Keyboard,Electronics,5,213.75,0.05,71.07,West,Customer_005
+ORD0163,2025-11-20,Notebook,Stationery,4,32.0,0.0,13.7,East,Customer_039
+ORD0164,2025-11-28,Coffee Maker,Appliances,2,161.5,0.15,38.65,West,Customer_070
+ORD0165,2025-06-22,Headphones,Electronics,1,80.0,0.0,22.82,West,Customer_057
+ORD0166,2025-05-10,Desk,Furniture,4,792.0,0.1,151.84,South,Customer_152
+ORD0167,2025-04-05,Blender,Appliances,4,280.0,0.0,123.26,East,Customer_163
+ORD0168,2025-04-25,Smartphone,Electronics,4,1512.0,0.1,282.43,West,Customer_182
+ORD0169,2025-08-31,Water Bottle,Accessories,2,30.6,0.15,11.55,North,Customer_045
+ORD0170,2025-10-19,Backpack,Accessories,4,140.0,0.0,60.63,South,Customer_107
+ORD0171,2025-10-09,Office Chair,Furniture,1,180.0,0.0,65.68,East,Customer_007
+ORD0172,2025-10-26,Desk,Furniture,2,396.0,0.1,119.57,West,Customer_143
+ORD0173,2025-10-10,Blender,Appliances,5,350.0,0.0,117.92,West,Customer_142
+ORD0174,2025-03-10,Blender,Appliances,1,66.5,0.05,12.34,North,Customer_131
+ORD0175,2025-05-28,Blender,Appliances,2,140.0,0.0,50.21,East,Customer_089
+ORD0176,2025-01-11,Blender,Appliances,5,315.0,0.1,112.02,North,Customer_161
+ORD0177,2025-09-11,Keyboard,Electronics,2,81.0,0.1,27.31,North,Customer_071
+ORD0178,2025-11-26,Coffee Maker,Appliances,1,90.25,0.05,37.82,South,Customer_028
+ORD0179,2025-12-26,Water Bottle,Accessories,2,34.2,0.05,8.08,North,Customer_017
+ORD0180,2025-02-07,Notebook,Stationery,2,16.0,0.0,5.22,North,Customer_074
+ORD0181,2025-05-14,Blender,Appliances,5,350.0,0.0,94.73,North,Customer_066
+ORD0182,2025-07-19,Backpack,Accessories,2,66.5,0.05,22.53,North,Customer_167
+ORD0183,2025-01-23,Notebook,Stationery,4,32.0,0.0,9.97,West,Customer_059
+ORD0184,2025-10-30,Laptop,Electronics,2,1040.0,0.2,245.05,North,Customer_192
+ORD0185,2025-12-12,Laptop,Electronics,5,3250.0,0.0,1172.74,South,Customer_116
+ORD0186,2025-10-29,Backpack,Accessories,5,157.5,0.1,64.0,South,Customer_155
+ORD0187,2025-12-29,Coffee Maker,Appliances,5,451.25,0.05,83.05,South,Customer_113
+ORD0188,2025-08-06,Backpack,Accessories,2,70.0,0.0,22.73,West,Customer_044
+ORD0189,2025-05-21,Keyboard,Electronics,1,42.75,0.05,10.02,East,Customer_180
+ORD0190,2025-04-14,Backpack,Accessories,1,33.25,0.05,14.12,North,Customer_051
+ORD0191,2025-07-29,Headphones,Electronics,3,240.0,0.0,74.09,West,Customer_220
+ORD0192,2025-04-21,Notebook,Stationery,1,7.6,0.05,2.12,East,Customer_137
+ORD0193,2025-04-14,Desk,Furniture,2,440.0,0.0,115.33,West,Customer_130
+ORD0194,2025-11-12,Pen Set,Stationery,3,17.1,0.05,3.55,East,Customer_040
+ORD0195,2025-06-20,Coffee Maker,Appliances,1,90.25,0.05,39.8,West,Customer_101
+ORD0196,2025-12-22,Backpack,Accessories,4,119.0,0.15,43.49,South,Customer_198
+ORD0197,2025-11-20,Office Chair,Furniture,3,459.0,0.15,106.96,South,Customer_119
+ORD0198,2025-05-13,Laptop,Electronics,1,617.5,0.05,113.8,North,Customer_158
+ORD0199,2025-10-20,Headphones,Electronics,5,400.0,0.0,72.32,South,Customer_223
+ORD0200,2025-11-24,Water Bottle,Accessories,3,54.0,0.0,24.12,North,Customer_131
+ORD0201,2025-05-07,Blender,Appliances,1,70.0,0.0,15.95,South,Customer_126
+ORD0202,2025-04-16,Pen Set,Stationery,5,24.0,0.2,8.62,North,Customer_116
+ORD0203,2025-04-02,Coffee Maker,Appliances,2,190.0,0.0,46.53,North,Customer_139
+ORD0204,2025-10-14,Desk,Furniture,2,374.0,0.15,121.92,North,Customer_216
+ORD0205,2025-02-20,Pen Set,Stationery,2,10.2,0.15,2.17,South,Customer_218
+ORD0206,2025-01-29,Backpack,Accessories,5,175.0,0.0,74.63,North,Customer_213
+ORD0207,2025-10-23,Keyboard,Electronics,3,135.0,0.0,48.07,East,Customer_082
+ORD0208,2025-10-24,Laptop,Electronics,2,1170.0,0.1,388.92,West,Customer_150
+ORD0209,2025-08-02,Laptop,Electronics,1,552.5,0.15,178.32,East,Customer_091
+ORD0210,2025-09-24,Water Bottle,Accessories,3,54.0,0.0,13.52,South,Customer_066
+ORD0211,2025-09-14,Keyboard,Electronics,3,121.5,0.1,52.39,East,Customer_198
+ORD0212,2025-10-29,Blender,Appliances,1,63.0,0.1,11.48,East,Customer_087
+ORD0213,2025-04-11,Notebook,Stationery,3,21.6,0.1,6.73,South,Customer_143
+ORD0214,2025-12-12,Smartphone,Electronics,5,2100.0,0.0,772.66,South,Customer_244
+ORD0215,2025-04-20,Headphones,Electronics,4,272.0,0.15,66.14,East,Customer_077
+ORD0216,2025-07-01,Laptop,Electronics,2,1170.0,0.1,250.33,East,Customer_151
+ORD0217,2025-11-09,Office Chair,Furniture,3,540.0,0.0,177.82,South,Customer_142
+ORD0218,2025-01-01,Laptop,Electronics,4,2470.0,0.05,1025.57,East,Customer_030
+ORD0219,2025-11-15,Pen Set,Stationery,3,17.1,0.05,7.5,West,Customer_014
+ORD0220,2025-02-24,Laptop,Electronics,2,1040.0,0.2,432.21,North,Customer_083
+ORD0221,2025-05-29,Coffee Maker,Appliances,3,242.25,0.15,63.27,West,Customer_212
+ORD0222,2025-11-05,Laptop,Electronics,5,2600.0,0.2,659.88,East,Customer_124
+ORD0223,2025-05-17,Smartphone,Electronics,1,420.0,0.0,90.03,South,Customer_120
+ORD0224,2025-07-21,Smartphone,Electronics,5,1995.0,0.05,845.75,South,Customer_009
+ORD0225,2025-11-09,Blender,Appliances,1,66.5,0.05,24.52,East,Customer_053
+ORD0226,2025-04-27,Desk,Furniture,3,660.0,0.0,166.87,North,Customer_196
+ORD0227,2025-06-03,Notebook,Stationery,3,20.4,0.15,4.49,North,Customer_125
+ORD0228,2025-10-18,Office Chair,Furniture,1,144.0,0.2,40.45,West,Customer_221
+ORD0229,2025-03-04,Laptop,Electronics,1,650.0,0.0,217.18,East,Customer_064
+ORD0230,2025-09-01,Laptop,Electronics,2,1235.0,0.05,336.06,West,Customer_020
+ORD0231,2025-01-25,Headphones,Electronics,5,380.0,0.05,159.21,North,Customer_201
+ORD0232,2025-03-31,Smartphone,Electronics,5,2100.0,0.0,452.53,South,Customer_216
+ORD0233,2025-03-16,Office Chair,Furniture,1,180.0,0.0,47.25,West,Customer_076
+ORD0234,2025-10-21,Blender,Appliances,4,266.0,0.05,109.82,East,Customer_026
+ORD0235,2025-07-29,Water Bottle,Accessories,4,68.4,0.05,19.57,East,Customer_038
+ORD0236,2025-12-13,Desk,Furniture,4,792.0,0.1,219.63,East,Customer_199
+ORD0237,2025-01-17,Notebook,Stationery,4,32.0,0.0,11.08,North,Customer_067
+ORD0238,2025-05-08,Keyboard,Electronics,4,144.0,0.2,41.45,East,Customer_105
+ORD0239,2025-12-30,Notebook,Stationery,1,8.0,0.0,2.72,South,Customer_153
+ORD0240,2025-09-08,Coffee Maker,Appliances,2,180.5,0.05,58.2,South,Customer_027
+ORD0241,2025-06-28,Pen Set,Stationery,3,18.0,0.0,3.38,North,Customer_109
+ORD0242,2025-07-01,Coffee Maker,Appliances,1,85.5,0.1,27.63,West,Customer_237
+ORD0243,2025-06-01,Laptop,Electronics,4,2600.0,0.0,807.37,South,Customer_049
+ORD0244,2025-01-25,Desk,Furniture,1,220.0,0.0,96.82,West,Customer_097
+ORD0245,2025-06-29,Pen Set,Stationery,2,11.4,0.05,3.78,West,Customer_062
+ORD0246,2025-07-17,Office Chair,Furniture,2,360.0,0.0,71.43,North,Customer_088
+ORD0247,2025-12-10,Keyboard,Electronics,5,225.0,0.0,51.54,North,Customer_051
+ORD0248,2025-06-10,Smartphone,Electronics,3,1197.0,0.05,256.11,North,Customer_192
+ORD0249,2025-06-26,Desk,Furniture,3,660.0,0.0,216.7,East,Customer_046
+ORD0250,2025-10-12,Desk,Furniture,5,1045.0,0.05,351.23,West,Customer_072
+ORD0251,2025-03-04,Coffee Maker,Appliances,5,427.5,0.1,122.21,West,Customer_161
+ORD0252,2025-05-30,Laptop,Electronics,5,2925.0,0.1,562.8,North,Customer_008
+ORD0253,2025-06-03,Backpack,Accessories,1,31.5,0.1,13.74,North,Customer_175
+ORD0254,2025-06-05,Blender,Appliances,1,63.0,0.1,16.67,South,Customer_068
+ORD0255,2025-02-18,Coffee Maker,Appliances,1,90.25,0.05,31.62,East,Customer_239
+ORD0256,2025-12-03,Desk,Furniture,4,836.0,0.05,172.98,West,Customer_122
+ORD0257,2025-03-25,Headphones,Electronics,3,228.0,0.05,44.63,East,Customer_029
+ORD0258,2025-12-27,Keyboard,Electronics,1,40.5,0.1,8.51,North,Customer_010
+ORD0259,2025-06-26,Blender,Appliances,2,140.0,0.0,58.63,East,Customer_028
+ORD0260,2025-05-28,Coffee Maker,Appliances,3,256.5,0.1,107.08,South,Customer_093
+ORD0261,2025-04-28,Keyboard,Electronics,3,128.25,0.05,52.79,North,Customer_169
+ORD0262,2025-12-08,Headphones,Electronics,4,320.0,0.0,102.01,North,Customer_207
+ORD0263,2025-03-04,Water Bottle,Accessories,2,30.6,0.15,7.09,East,Customer_223
+ORD0264,2025-07-08,Headphones,Electronics,1,72.0,0.1,19.72,West,Customer_021
+ORD0265,2025-12-26,Headphones,Electronics,3,228.0,0.05,61.17,East,Customer_073
+ORD0266,2025-02-18,Keyboard,Electronics,5,191.25,0.15,55.58,West,Customer_098
+ORD0267,2025-11-23,Notebook,Stationery,3,22.8,0.05,6.69,North,Customer_063
+ORD0268,2025-09-14,Keyboard,Electronics,3,128.25,0.05,44.86,North,Customer_118
+ORD0269,2025-08-12,Backpack,Accessories,4,133.0,0.05,40.97,South,Customer_184
+ORD0270,2025-05-21,Laptop,Electronics,4,2470.0,0.05,1016.4,West,Customer_065
+ORD0271,2025-08-03,Pen Set,Stationery,1,5.1,0.15,1.83,South,Customer_188
+ORD0272,2025-07-30,Notebook,Stationery,2,14.4,0.1,5.16,East,Customer_219
+ORD0273,2025-11-14,Smartphone,Electronics,3,1260.0,0.0,336.64,North,Customer_136
+ORD0274,2025-02-01,Pen Set,Stationery,2,10.2,0.15,2.99,South,Customer_065
+ORD0275,2025-06-07,Laptop,Electronics,4,2600.0,0.0,487.64,South,Customer_120
+ORD0276,2025-10-12,Coffee Maker,Appliances,3,270.75,0.05,111.91,South,Customer_155
+ORD0277,2025-11-01,Blender,Appliances,3,199.5,0.05,81.16,South,Customer_006
+ORD0278,2025-10-13,Backpack,Accessories,3,105.0,0.0,33.42,South,Customer_229
+ORD0279,2025-05-24,Backpack,Accessories,2,70.0,0.0,13.43,North,Customer_035
+ORD0280,2025-01-19,Smartphone,Electronics,4,1344.0,0.2,406.89,North,Customer_077
+ORD0281,2025-01-18,Notebook,Stationery,3,19.2,0.2,6.62,North,Customer_224
+ORD0282,2025-09-14,Water Bottle,Accessories,4,57.6,0.2,18.49,North,Customer_162
+ORD0283,2025-03-19,Headphones,Electronics,5,360.0,0.1,80.97,East,Customer_131
+ORD0284,2025-06-24,Notebook,Stationery,2,13.6,0.15,3.52,South,Customer_241
+ORD0285,2025-07-13,Blender,Appliances,5,350.0,0.0,131.96,West,Customer_139
+ORD0286,2025-04-23,Water Bottle,Accessories,4,72.0,0.0,21.12,West,Customer_125
+ORD0287,2025-04-24,Backpack,Accessories,3,105.0,0.0,24.09,West,Customer_179
+ORD0288,2025-08-10,Keyboard,Electronics,5,180.0,0.2,38.22,West,Customer_214
+ORD0289,2025-06-15,Blender,Appliances,1,63.0,0.1,20.5,East,Customer_085
+ORD0290,2025-11-15,Laptop,Electronics,4,2210.0,0.15,570.32,South,Customer_147
+ORD0291,2025-05-12,Smartphone,Electronics,3,1071.0,0.15,273.13,North,Customer_047
+ORD0292,2025-09-21,Laptop,Electronics,4,2600.0,0.0,646.41,East,Customer_220
+ORD0293,2025-02-24,Blender,Appliances,5,315.0,0.1,118.3,South,Customer_250
+ORD0294,2025-12-25,Office Chair,Furniture,4,576.0,0.2,111.59,South,Customer_048
+ORD0295,2025-05-11,Office Chair,Furniture,4,684.0,0.05,148.32,East,Customer_183
+ORD0296,2025-10-15,Coffee Maker,Appliances,2,180.5,0.05,55.76,South,Customer_216
+ORD0297,2025-09-23,Notebook,Stationery,3,22.8,0.05,7.23,South,Customer_209
+ORD0298,2025-06-11,Backpack,Accessories,3,89.25,0.15,29.17,West,Customer_179
+ORD0299,2025-03-28,Backpack,Accessories,4,119.0,0.15,38.24,East,Customer_073
+ORD0300,2025-02-24,Headphones,Electronics,4,320.0,0.0,88.69,North,Customer_096
+ORD0301,2025-10-15,Headphones,Electronics,3,240.0,0.0,91.41,North,Customer_013
+ORD0302,2025-06-27,Headphones,Electronics,5,340.0,0.15,151.25,West,Customer_022
+ORD0303,2025-12-15,Keyboard,Electronics,5,225.0,0.0,48.27,South,Customer_042
+ORD0304,2025-01-08,Pen Set,Stationery,5,28.5,0.05,6.63,West,Customer_035
+ORD0305,2025-11-17,Desk,Furniture,1,198.0,0.1,36.15,South,Customer_008
+ORD0306,2025-11-09,Pen Set,Stationery,2,10.2,0.15,3.78,East,Customer_067
+ORD0307,2025-09-04,Laptop,Electronics,1,650.0,0.0,181.42,East,Customer_037
+ORD0308,2025-11-19,Pen Set,Stationery,5,27.0,0.1,6.54,West,Customer_201
+ORD0309,2025-09-12,Keyboard,Electronics,1,38.25,0.15,10.88,West,Customer_023
+ORD0310,2025-11-24,Coffee Maker,Appliances,1,85.5,0.1,32.0,West,Customer_158
+ORD0311,2025-02-23,Laptop,Electronics,3,1950.0,0.0,819.06,West,Customer_205
+ORD0312,2025-09-06,Pen Set,Stationery,5,27.0,0.1,12.11,East,Customer_123
+ORD0313,2025-08-27,Keyboard,Electronics,2,90.0,0.0,28.33,South,Customer_124
+ORD0314,2025-08-17,Desk,Furniture,4,880.0,0.0,227.28,West,Customer_111
+ORD0315,2025-03-08,Pen Set,Stationery,4,20.4,0.15,6.97,East,Customer_206
+ORD0316,2025-02-20,Keyboard,Electronics,3,135.0,0.0,39.49,East,Customer_065
+ORD0317,2025-04-07,Headphones,Electronics,1,72.0,0.1,13.37,North,Customer_147
+ORD0318,2025-04-02,Backpack,Accessories,5,166.25,0.05,40.72,East,Customer_081
+ORD0319,2025-09-21,Headphones,Electronics,2,152.0,0.05,42.76,West,Customer_148
+ORD0320,2025-10-18,Backpack,Accessories,2,70.0,0.0,18.01,West,Customer_053
+ORD0321,2025-04-06,Smartphone,Electronics,4,1680.0,0.0,404.3,South,Customer_012
+ORD0322,2025-03-29,Smartphone,Electronics,2,840.0,0.0,235.22,East,Customer_105
+ORD0323,2025-03-19,Smartphone,Electronics,4,1596.0,0.05,673.92,North,Customer_250
+ORD0324,2025-10-15,Desk,Furniture,5,1100.0,0.0,412.98,South,Customer_209
+ORD0325,2025-04-30,Headphones,Electronics,2,152.0,0.05,54.43,West,Customer_121
+ORD0326,2025-10-29,Backpack,Accessories,5,148.75,0.15,33.73,East,Customer_147
+ORD0327,2025-06-14,Keyboard,Electronics,1,38.25,0.15,13.98,West,Customer_082
+ORD0328,2025-07-01,Laptop,Electronics,3,1852.5,0.05,378.49,West,Customer_056
+ORD0329,2025-08-11,Keyboard,Electronics,4,162.0,0.1,67.83,East,Customer_218
+ORD0330,2025-11-07,Laptop,Electronics,5,3087.5,0.05,861.93,West,Customer_183
+ORD0331,2025-01-07,Office Chair,Furniture,2,360.0,0.0,137.29,East,Customer_013
+ORD0332,2025-11-26,Keyboard,Electronics,5,180.0,0.2,44.01,North,Customer_196
+ORD0333,2025-09-20,Pen Set,Stationery,1,6.0,0.0,2.53,East,Customer_211
+ORD0334,2025-06-10,Pen Set,Stationery,4,19.2,0.2,8.1,South,Customer_048
+ORD0335,2025-05-31,Notebook,Stationery,4,27.2,0.15,8.74,West,Customer_146
+ORD0336,2025-03-26,Headphones,Electronics,3,228.0,0.05,99.38,North,Customer_013
+ORD0337,2025-05-27,Laptop,Electronics,2,1235.0,0.05,417.1,South,Customer_016
+ORD0338,2025-04-22,Laptop,Electronics,1,585.0,0.1,188.65,West,Customer_214
+ORD0339,2025-02-05,Blender,Appliances,1,63.0,0.1,15.52,North,Customer_162
+ORD0340,2025-10-12,Coffee Maker,Appliances,1,95.0,0.0,26.04,South,Customer_003
+ORD0341,2025-07-07,Headphones,Electronics,4,256.0,0.2,111.59,West,Customer_232
+ORD0342,2025-03-23,Desk,Furniture,1,187.0,0.15,69.64,East,Customer_013
+ORD0343,2025-01-02,Notebook,Stationery,1,6.8,0.15,1.62,North,Customer_044
+ORD0344,2025-10-30,Desk,Furniture,5,990.0,0.1,380.84,South,Customer_024
+ORD0345,2025-07-16,Desk,Furniture,2,440.0,0.0,183.23,South,Customer_163
+ORD0346,2025-01-11,Desk,Furniture,1,198.0,0.1,71.45,West,Customer_182
+ORD0347,2025-08-22,Headphones,Electronics,4,320.0,0.0,103.9,West,Customer_122
+ORD0348,2025-07-14,Desk,Furniture,4,836.0,0.05,204.13,East,Customer_156
+ORD0349,2025-04-29,Pen Set,Stationery,1,5.7,0.05,1.06,East,Customer_246
+ORD0350,2025-01-20,Coffee Maker,Appliances,5,475.0,0.0,164.68,North,Customer_162
+ORD0351,2025-09-18,Coffee Maker,Appliances,5,475.0,0.0,211.5,North,Customer_153
+ORD0352,2025-10-20,Smartphone,Electronics,1,378.0,0.1,147.31,North,Customer_126
+ORD0353,2025-09-13,Office Chair,Furniture,4,720.0,0.0,265.72,West,Customer_205
+ORD0354,2025-08-10,Laptop,Electronics,4,2210.0,0.15,980.42,East,Customer_008
+ORD0355,2025-08-14,Blender,Appliances,1,63.0,0.1,23.4,North,Customer_214
+ORD0356,2025-02-22,Laptop,Electronics,3,1950.0,0.0,842.91,North,Customer_157
+ORD0357,2025-12-21,Office Chair,Furniture,2,324.0,0.1,104.39,West,Customer_215
+ORD0358,2025-12-08,Blender,Appliances,4,280.0,0.0,53.59,North,Customer_119
+ORD0359,2025-12-30,Headphones,Electronics,5,380.0,0.05,104.21,East,Customer_143
+ORD0360,2025-10-07,Keyboard,Electronics,4,162.0,0.1,63.93,South,Customer_236
+ORD0361,2025-03-22,Headphones,Electronics,2,136.0,0.15,30.09,East,Customer_045
+ORD0362,2025-07-21,Laptop,Electronics,3,1950.0,0.0,450.44,West,Customer_068
+ORD0363,2025-06-07,Laptop,Electronics,4,2340.0,0.1,541.33,East,Customer_052
+ORD0364,2025-04-30,Blender,Appliances,4,266.0,0.05,115.35,South,Customer_242
+ORD0365,2025-02-28,Blender,Appliances,2,140.0,0.0,62.7,West,Customer_105
+ORD0366,2025-08-03,Office Chair,Furniture,3,540.0,0.0,182.4,South,Customer_155
+ORD0367,2025-05-08,Desk,Furniture,2,440.0,0.0,138.53,North,Customer_046
+ORD0368,2025-08-12,Headphones,Electronics,5,360.0,0.1,71.73,South,Customer_210
+ORD0369,2025-07-28,Blender,Appliances,2,140.0,0.0,45.66,East,Customer_222
+ORD0370,2025-04-25,Backpack,Accessories,5,166.25,0.05,34.52,West,Customer_161
+ORD0371,2025-07-28,Office Chair,Furniture,1,144.0,0.2,33.96,East,Customer_095
+ORD0372,2025-01-14,Pen Set,Stationery,4,21.6,0.1,9.08,West,Customer_099
+ORD0373,2025-01-09,Laptop,Electronics,4,2080.0,0.2,536.3,South,Customer_190
+ORD0374,2025-02-09,Office Chair,Furniture,1,180.0,0.0,58.69,South,Customer_019
+ORD0375,2025-08-25,Headphones,Electronics,2,128.0,0.2,51.03,East,Customer_029
+ORD0376,2025-10-08,Blender,Appliances,3,199.5,0.05,52.16,East,Customer_245
+ORD0377,2025-12-25,Laptop,Electronics,2,1040.0,0.2,357.7,South,Customer_008
+ORD0378,2025-07-20,Keyboard,Electronics,4,180.0,0.0,49.87,East,Customer_081
+ORD0379,2025-09-03,Office Chair,Furniture,3,432.0,0.2,105.34,North,Customer_086
+ORD0380,2025-10-05,Notebook,Stationery,4,32.0,0.0,14.32,North,Customer_220
+ORD0381,2025-08-23,Laptop,Electronics,4,2600.0,0.0,724.68,West,Customer_170
+ORD0382,2025-01-04,Headphones,Electronics,4,320.0,0.0,99.53,West,Customer_091
+ORD0383,2025-06-03,Smartphone,Electronics,5,2100.0,0.0,716.63,West,Customer_141
+ORD0384,2025-01-29,Backpack,Accessories,5,175.0,0.0,65.1,West,Customer_247
+ORD0385,2025-04-19,Water Bottle,Accessories,3,43.2,0.2,13.67,North,Customer_093
+ORD0386,2025-04-08,Desk,Furniture,1,198.0,0.1,84.25,South,Customer_163
+ORD0387,2025-08-03,Water Bottle,Accessories,3,43.2,0.2,12.71,South,Customer_017
+ORD0388,2025-10-20,Headphones,Electronics,2,128.0,0.2,44.25,North,Customer_091
+ORD0389,2025-03-16,Pen Set,Stationery,2,10.8,0.1,4.16,South,Customer_154
+ORD0390,2025-11-22,Pen Set,Stationery,5,24.0,0.2,10.62,East,Customer_203
+ORD0391,2025-05-26,Smartphone,Electronics,1,420.0,0.0,184.92,North,Customer_022
+ORD0392,2025-05-08,Desk,Furniture,2,396.0,0.1,154.15,West,Customer_197
+ORD0393,2025-12-07,Notebook,Stationery,3,22.8,0.05,7.63,West,Customer_026
+ORD0394,2025-02-11,Smartphone,Electronics,3,1260.0,0.0,446.89,East,Customer_247
+ORD0395,2025-12-22,Coffee Maker,Appliances,2,161.5,0.15,54.38,West,Customer_023
+ORD0396,2025-02-10,Water Bottle,Accessories,2,30.6,0.15,9.27,North,Customer_221
+ORD0397,2025-02-03,Smartphone,Electronics,1,420.0,0.0,121.66,South,Customer_156
+ORD0398,2025-01-17,Water Bottle,Accessories,1,17.1,0.05,6.33,East,Customer_165
+ORD0399,2025-06-14,Laptop,Electronics,1,617.5,0.05,142.68,West,Customer_191
+ORD0400,2025-06-02,Pen Set,Stationery,5,27.0,0.1,6.51,West,Customer_234
+ORD0401,2025-03-17,Laptop,Electronics,4,2600.0,0.0,555.13,East,Customer_181
+ORD0402,2025-03-28,Backpack,Accessories,4,133.0,0.05,58.5,South,Customer_181
+ORD0403,2025-04-27,Coffee Maker,Appliances,1,95.0,0.0,32.07,South,Customer_070
+ORD0404,2025-12-28,Desk,Furniture,5,990.0,0.1,391.89,East,Customer_166
+ORD0405,2025-12-08,Notebook,Stationery,5,40.0,0.0,15.51,East,Customer_086
+ORD0406,2025-01-27,Water Bottle,Accessories,4,57.6,0.2,22.43,East,Customer_164
+ORD0407,2025-11-09,Notebook,Stationery,1,6.8,0.15,2.28,South,Customer_030
+ORD0408,2025-10-14,Water Bottle,Accessories,5,81.0,0.1,18.59,South,Customer_185
+ORD0409,2025-05-14,Headphones,Electronics,3,192.0,0.2,65.37,West,Customer_248
+ORD0410,2025-08-07,Smartphone,Electronics,5,1995.0,0.05,817.17,West,Customer_059
+ORD0411,2025-06-17,Backpack,Accessories,2,63.0,0.1,25.5,East,Customer_009
+ORD0412,2025-04-08,Pen Set,Stationery,1,4.8,0.2,2.11,North,Customer_017
+ORD0413,2025-09-25,Blender,Appliances,4,238.0,0.15,66.48,East,Customer_149
+ORD0414,2025-08-25,Water Bottle,Accessories,5,90.0,0.0,28.01,North,Customer_051
+ORD0415,2025-11-05,Notebook,Stationery,4,25.6,0.2,8.42,South,Customer_104
+ORD0416,2025-06-22,Backpack,Accessories,3,89.25,0.15,37.22,South,Customer_167
+ORD0417,2025-07-09,Keyboard,Electronics,5,191.25,0.15,71.91,East,Customer_169
+ORD0418,2025-05-02,Keyboard,Electronics,5,225.0,0.0,88.29,West,Customer_052
+ORD0419,2025-02-15,Laptop,Electronics,5,2762.5,0.15,720.14,West,Customer_112
+ORD0420,2025-03-05,Pen Set,Stationery,5,25.5,0.15,8.06,East,Customer_218
+ORD0421,2025-05-10,Blender,Appliances,4,252.0,0.1,63.43,South,Customer_113
+ORD0422,2025-11-06,Headphones,Electronics,3,216.0,0.1,89.95,South,Customer_058
+ORD0423,2025-12-29,Notebook,Stationery,1,6.4,0.2,2.12,West,Customer_216
+ORD0424,2025-07-12,Blender,Appliances,3,199.5,0.05,51.74,North,Customer_177
+ORD0425,2025-11-03,Smartphone,Electronics,3,1197.0,0.05,438.84,West,Customer_134
+ORD0426,2025-06-30,Smartphone,Electronics,5,1680.0,0.2,431.94,East,Customer_204
+ORD0427,2025-10-19,Notebook,Stationery,3,20.4,0.15,4.73,East,Customer_196
+ORD0428,2025-10-09,Desk,Furniture,4,880.0,0.0,188.95,East,Customer_057
+ORD0429,2025-01-29,Headphones,Electronics,5,400.0,0.0,146.21,East,Customer_195
+ORD0430,2025-05-29,Backpack,Accessories,2,59.5,0.15,12.22,South,Customer_244
+ORD0431,2025-09-24,Water Bottle,Accessories,4,72.0,0.0,32.02,North,Customer_075
+ORD0432,2025-10-23,Desk,Furniture,5,1045.0,0.05,294.95,North,Customer_005
+ORD0433,2025-01-11,Water Bottle,Accessories,1,15.3,0.15,4.38,West,Customer_059
+ORD0434,2025-06-13,Water Bottle,Accessories,1,18.0,0.0,6.0,East,Customer_214
+ORD0435,2025-04-23,Desk,Furniture,5,1100.0,0.0,434.0,East,Customer_196
+ORD0436,2025-07-06,Laptop,Electronics,1,585.0,0.1,157.19,East,Customer_215
+ORD0437,2025-10-22,Keyboard,Electronics,3,121.5,0.1,34.96,West,Customer_029
+ORD0438,2025-08-20,Water Bottle,Accessories,2,30.6,0.15,6.21,West,Customer_218
+ORD0439,2025-08-15,Desk,Furniture,5,880.0,0.2,371.5,South,Customer_069
+ORD0440,2025-11-06,Desk,Furniture,4,836.0,0.05,209.64,South,Customer_212
+ORD0441,2025-04-08,Coffee Maker,Appliances,1,95.0,0.0,29.42,East,Customer_131
+ORD0442,2025-02-24,Blender,Appliances,2,133.0,0.05,33.27,South,Customer_124
+ORD0443,2025-04-21,Office Chair,Furniture,2,324.0,0.1,133.21,East,Customer_039
+ORD0444,2025-06-01,Laptop,Electronics,3,1950.0,0.0,376.58,East,Customer_041
+ORD0445,2025-09-03,Pen Set,Stationery,4,22.8,0.05,6.42,East,Customer_066
+ORD0446,2025-03-10,Office Chair,Furniture,5,900.0,0.0,170.5,East,Customer_027
+ORD0447,2025-11-08,Blender,Appliances,2,133.0,0.05,35.72,South,Customer_233
+ORD0448,2025-10-16,Blender,Appliances,3,210.0,0.0,60.61,North,Customer_196
+ORD0449,2025-09-07,Blender,Appliances,1,70.0,0.0,23.01,North,Customer_079
+ORD0450,2025-02-05,Office Chair,Furniture,3,486.0,0.1,102.83,East,Customer_248
+ORD0451,2025-08-27,Notebook,Stationery,4,28.8,0.1,7.67,West,Customer_193
+ORD0452,2025-05-28,Keyboard,Electronics,1,42.75,0.05,8.43,North,Customer_164
+ORD0453,2025-08-15,Desk,Furniture,3,528.0,0.2,180.71,North,Customer_046
+ORD0454,2025-09-01,Keyboard,Electronics,2,81.0,0.1,31.76,South,Customer_145
+ORD0455,2025-12-03,Headphones,Electronics,2,160.0,0.0,53.27,East,Customer_244
+ORD0456,2025-12-31,Notebook,Stationery,3,24.0,0.0,5.57,East,Customer_015
+ORD0457,2025-07-20,Pen Set,Stationery,4,22.8,0.05,5.81,South,Customer_147
+ORD0458,2025-06-03,Keyboard,Electronics,4,162.0,0.1,45.01,South,Customer_178
+ORD0459,2025-03-14,Smartphone,Electronics,4,1680.0,0.0,459.35,North,Customer_151
+ORD0460,2025-07-20,Blender,Appliances,4,280.0,0.0,107.22,North,Customer_110
+ORD0461,2025-10-23,Water Bottle,Accessories,5,90.0,0.0,18.36,East,Customer_061
+ORD0462,2025-01-17,Headphones,Electronics,2,144.0,0.1,41.21,East,Customer_016
+ORD0463,2025-05-09,Laptop,Electronics,2,1235.0,0.05,444.7,South,Customer_038
+ORD0464,2025-08-05,Pen Set,Stationery,3,17.1,0.05,6.39,West,Customer_174
+ORD0465,2025-03-02,Headphones,Electronics,3,216.0,0.1,53.88,West,Customer_091
+ORD0466,2025-04-14,Blender,Appliances,3,189.0,0.1,63.23,North,Customer_134
+ORD0467,2025-02-11,Water Bottle,Accessories,3,51.3,0.05,19.36,West,Customer_097
+ORD0468,2025-01-25,Notebook,Stationery,5,36.0,0.1,8.55,North,Customer_002
+ORD0469,2025-02-08,Water Bottle,Accessories,5,76.5,0.15,21.25,South,Customer_250
+ORD0470,2025-10-18,Office Chair,Furniture,4,684.0,0.05,281.13,East,Customer_092
+ORD0471,2025-05-11,Water Bottle,Accessories,2,30.6,0.15,11.35,East,Customer_186
+ORD0472,2025-08-17,Office Chair,Furniture,1,180.0,0.0,52.31,East,Customer_061
+ORD0473,2025-04-18,Notebook,Stationery,3,22.8,0.05,4.55,East,Customer_129
+ORD0474,2025-06-21,Backpack,Accessories,3,99.75,0.05,27.24,North,Customer_102
+ORD0475,2025-04-12,Blender,Appliances,5,350.0,0.0,150.84,South,Customer_092
+ORD0476,2025-12-20,Office Chair,Furniture,5,810.0,0.1,206.91,East,Customer_084
+ORD0477,2025-01-12,Laptop,Electronics,3,1950.0,0.0,725.24,West,Customer_140
+ORD0478,2025-10-02,Water Bottle,Accessories,4,68.4,0.05,20.56,North,Customer_021
+ORD0479,2025-04-11,Water Bottle,Accessories,5,85.5,0.05,19.35,North,Customer_237
+ORD0480,2025-02-13,Laptop,Electronics,5,3250.0,0.0,1151.49,South,Customer_058
+ORD0481,2025-11-01,Smartphone,Electronics,1,420.0,0.0,86.54,South,Customer_243
+ORD0482,2025-01-17,Desk,Furniture,5,1045.0,0.05,415.55,South,Customer_005
+ORD0483,2025-11-26,Backpack,Accessories,2,59.5,0.15,21.24,West,Customer_195
+ORD0484,2025-02-26,Pen Set,Stationery,1,6.0,0.0,2.22,East,Customer_165
+ORD0485,2025-11-07,Office Chair,Furniture,5,810.0,0.1,280.34,West,Customer_151
+ORD0486,2025-10-30,Laptop,Electronics,5,3250.0,0.0,1460.75,South,Customer_229
+ORD0487,2025-01-12,Notebook,Stationery,4,30.4,0.05,12.36,North,Customer_158
+ORD0488,2025-11-14,Office Chair,Furniture,1,171.0,0.05,43.13,East,Customer_206
+ORD0489,2025-03-21,Desk,Furniture,2,418.0,0.05,176.21,West,Customer_162
+ORD0490,2025-08-04,Notebook,Stationery,1,8.0,0.0,2.93,East,Customer_247
+ORD0491,2025-12-05,Headphones,Electronics,3,240.0,0.0,59.44,West,Customer_072
+ORD0492,2025-09-21,Blender,Appliances,3,199.5,0.05,67.38,South,Customer_225
+ORD0493,2025-05-29,Water Bottle,Accessories,3,48.6,0.1,16.47,South,Customer_193
+ORD0494,2025-03-22,Headphones,Electronics,5,380.0,0.05,128.73,South,Customer_129
+ORD0495,2025-08-03,Office Chair,Furniture,2,360.0,0.0,70.13,West,Customer_177
+ORD0496,2025-07-17,Desk,Furniture,5,1100.0,0.0,394.85,West,Customer_088
+ORD0497,2025-07-19,Backpack,Accessories,2,66.5,0.05,27.87,South,Customer_049
+ORD0498,2025-01-25,Blender,Appliances,3,210.0,0.0,65.71,North,Customer_193
+ORD0499,2025-03-30,Office Chair,Furniture,1,162.0,0.1,35.4,East,Customer_131
+ORD0500,2025-09-25,Laptop,Electronics,5,2925.0,0.1,772.4,West,Customer_144
+ORD0501,2025-05-23,Keyboard,Electronics,1,40.5,0.1,10.6,West,Customer_065
+ORD0502,2025-02-28,Office Chair,Furniture,5,765.0,0.15,170.06,East,Customer_108
+ORD0503,2025-12-31,Blender,Appliances,3,210.0,0.0,64.36,North,Customer_083
+ORD0504,2025-01-26,Water Bottle,Accessories,3,45.9,0.15,9.72,East,Customer_139
+ORD0505,2025-02-16,Water Bottle,Accessories,5,85.5,0.05,23.52,South,Customer_179
+ORD0506,2025-10-15,Office Chair,Furniture,2,360.0,0.0,76.72,West,Customer_239
+ORD0507,2025-09-23,Notebook,Stationery,1,7.2,0.1,1.59,West,Customer_057
+ORD0508,2025-01-16,Keyboard,Electronics,1,45.0,0.0,15.69,North,Customer_246
+ORD0509,2025-07-18,Laptop,Electronics,4,2080.0,0.2,622.03,North,Customer_067
+ORD0510,2025-10-09,Office Chair,Furniture,3,540.0,0.0,136.68,West,Customer_059
+ORD0511,2025-03-27,Notebook,Stationery,4,30.4,0.05,7.75,South,Customer_223
+ORD0512,2025-09-07,Water Bottle,Accessories,3,45.9,0.15,15.96,South,Customer_062
+ORD0513,2025-09-27,Water Bottle,Accessories,1,17.1,0.05,4.78,South,Customer_061
+ORD0514,2025-12-01,Desk,Furniture,1,209.0,0.05,70.01,South,Customer_101
+ORD0515,2025-04-27,Office Chair,Furniture,5,855.0,0.05,228.36,West,Customer_209
+ORD0516,2025-01-07,Keyboard,Electronics,3,121.5,0.1,34.32,North,Customer_059
+ORD0517,2025-05-17,Smartphone,Electronics,4,1680.0,0.0,352.11,North,Customer_186
+ORD0518,2025-06-25,Keyboard,Electronics,1,45.0,0.0,12.89,North,Customer_064
+ORD0519,2025-11-24,Water Bottle,Accessories,2,30.6,0.15,8.99,South,Customer_062
+ORD0520,2025-11-11,Water Bottle,Accessories,2,36.0,0.0,12.17,East,Customer_054
+ORD0521,2025-08-03,Headphones,Electronics,3,240.0,0.0,69.13,South,Customer_094
+ORD0522,2025-03-23,Water Bottle,Accessories,4,64.8,0.1,16.11,West,Customer_081
+ORD0523,2025-08-11,Laptop,Electronics,2,1170.0,0.1,405.57,South,Customer_023
+ORD0524,2025-04-13,Pen Set,Stationery,2,9.6,0.2,3.2,South,Customer_038
+ORD0525,2025-09-30,Office Chair,Furniture,1,180.0,0.0,35.36,South,Customer_061
+ORD0526,2025-01-14,Keyboard,Electronics,1,42.75,0.05,9.7,North,Customer_122
+ORD0527,2025-06-08,Pen Set,Stationery,5,27.0,0.1,6.14,South,Customer_231
+ORD0528,2025-06-01,Notebook,Stationery,5,34.0,0.15,8.16,East,Customer_119
+ORD0529,2025-04-18,Smartphone,Electronics,4,1512.0,0.1,375.1,North,Customer_028
+ORD0530,2025-07-07,Laptop,Electronics,1,617.5,0.05,233.86,North,Customer_149
+ORD0531,2025-10-28,Blender,Appliances,3,178.5,0.15,49.96,South,Customer_178
+ORD0532,2025-04-08,Coffee Maker,Appliances,1,80.75,0.15,16.97,West,Customer_157
+ORD0533,2025-05-11,Keyboard,Electronics,5,191.25,0.15,42.44,East,Customer_225
+ORD0534,2025-10-20,Pen Set,Stationery,5,30.0,0.0,12.73,West,Customer_140
+ORD0535,2025-06-20,Blender,Appliances,3,178.5,0.15,41.7,North,Customer_202
+ORD0536,2025-07-02,Smartphone,Electronics,3,1008.0,0.2,387.87,East,Customer_144
+ORD0537,2025-12-30,Headphones,Electronics,5,400.0,0.0,76.19,East,Customer_187
+ORD0538,2025-02-08,Blender,Appliances,5,315.0,0.1,93.6,East,Customer_048
+ORD0539,2025-01-15,Laptop,Electronics,5,3250.0,0.0,1449.88,South,Customer_152
+ORD0540,2025-01-04,Laptop,Electronics,2,1170.0,0.1,428.9,East,Customer_207
+ORD0541,2025-12-15,Headphones,Electronics,3,240.0,0.0,47.19,North,Customer_085
+ORD0542,2025-07-29,Coffee Maker,Appliances,5,451.25,0.05,132.28,North,Customer_029
+ORD0543,2025-06-10,Office Chair,Furniture,3,513.0,0.05,132.87,East,Customer_153
+ORD0544,2025-01-16,Blender,Appliances,4,266.0,0.05,57.33,East,Customer_110
+ORD0545,2025-04-18,Headphones,Electronics,2,160.0,0.0,49.2,East,Customer_133
+ORD0546,2025-11-07,Laptop,Electronics,3,1852.5,0.05,586.46,South,Customer_113
+ORD0547,2025-08-15,Laptop,Electronics,2,1170.0,0.1,339.12,East,Customer_032
+ORD0548,2025-06-19,Pen Set,Stationery,3,15.3,0.15,5.39,South,Customer_210
+ORD0549,2025-02-03,Water Bottle,Accessories,3,54.0,0.0,17.0,North,Customer_059
+ORD0550,2025-09-08,Coffee Maker,Appliances,1,85.5,0.1,32.12,East,Customer_065
+ORD0551,2025-09-04,Blender,Appliances,4,266.0,0.05,105.04,South,Customer_214
+ORD0552,2025-09-26,Blender,Appliances,2,126.0,0.1,28.21,South,Customer_178
+ORD0553,2025-05-21,Smartphone,Electronics,4,1512.0,0.1,670.21,East,Customer_043
+ORD0554,2025-10-01,Headphones,Electronics,4,304.0,0.05,80.52,South,Customer_131
+ORD0555,2025-04-06,Smartphone,Electronics,4,1596.0,0.05,545.02,North,Customer_066
+ORD0556,2025-08-15,Headphones,Electronics,5,340.0,0.15,94.01,South,Customer_026
+ORD0557,2025-02-08,Notebook,Stationery,3,22.8,0.05,8.08,South,Customer_148
+ORD0558,2025-10-29,Laptop,Electronics,5,3087.5,0.05,1318.88,West,Customer_084
+ORD0559,2025-01-29,Water Bottle,Accessories,4,72.0,0.0,18.97,East,Customer_007
+ORD0560,2025-11-14,Pen Set,Stationery,5,24.0,0.2,6.37,East,Customer_181
+ORD0561,2025-09-02,Water Bottle,Accessories,1,14.4,0.2,6.36,South,Customer_209
+ORD0562,2025-08-24,Water Bottle,Accessories,1,17.1,0.05,3.78,South,Customer_110
+ORD0563,2025-07-04,Water Bottle,Accessories,4,72.0,0.0,23.94,West,Customer_177
+ORD0564,2025-09-29,Smartphone,Electronics,1,357.0,0.15,70.24,East,Customer_238
+ORD0565,2025-08-24,Headphones,Electronics,3,216.0,0.1,72.93,South,Customer_034
+ORD0566,2025-08-27,Backpack,Accessories,3,99.75,0.05,37.65,South,Customer_160
+ORD0567,2025-09-23,Notebook,Stationery,4,30.4,0.05,9.33,North,Customer_126
+ORD0568,2025-12-25,Keyboard,Electronics,1,36.0,0.2,11.93,West,Customer_151
+ORD0569,2025-12-06,Water Bottle,Accessories,3,54.0,0.0,19.93,South,Customer_056
+ORD0570,2025-03-06,Office Chair,Furniture,4,612.0,0.15,214.99,West,Customer_125
+ORD0571,2025-06-26,Smartphone,Electronics,5,2100.0,0.0,825.64,South,Customer_004
+ORD0572,2025-01-03,Coffee Maker,Appliances,2,190.0,0.0,41.14,East,Customer_120
+ORD0573,2025-05-22,Pen Set,Stationery,2,10.2,0.15,2.64,South,Customer_096
+ORD0574,2025-06-07,Keyboard,Electronics,5,213.75,0.05,51.14,West,Customer_238
+ORD0575,2025-11-20,Backpack,Accessories,3,105.0,0.0,42.31,East,Customer_145
+ORD0576,2025-05-26,Office Chair,Furniture,1,171.0,0.05,62.8,North,Customer_183
+ORD0577,2025-10-20,Backpack,Accessories,2,70.0,0.0,24.62,South,Customer_141
+ORD0578,2025-06-02,Keyboard,Electronics,1,42.75,0.05,11.54,West,Customer_145
+ORD0579,2025-07-12,Water Bottle,Accessories,2,36.0,0.0,10.97,East,Customer_013
+ORD0580,2025-03-14,Office Chair,Furniture,1,162.0,0.1,31.77,South,Customer_219
+ORD0581,2025-11-01,Backpack,Accessories,5,166.25,0.05,41.52,East,Customer_076
+ORD0582,2025-12-10,Pen Set,Stationery,4,21.6,0.1,5.88,North,Customer_227
+ORD0583,2025-05-20,Headphones,Electronics,2,160.0,0.0,41.82,East,Customer_089
+ORD0584,2025-07-06,Laptop,Electronics,5,2762.5,0.15,633.11,South,Customer_211
+ORD0585,2025-10-20,Headphones,Electronics,5,380.0,0.05,120.76,East,Customer_054
+ORD0586,2025-03-02,Keyboard,Electronics,4,144.0,0.2,28.55,North,Customer_160
+ORD0587,2025-07-17,Smartphone,Electronics,3,1260.0,0.0,372.79,West,Customer_053
+ORD0588,2025-10-22,Laptop,Electronics,3,1950.0,0.0,781.24,South,Customer_208
+ORD0589,2025-11-15,Notebook,Stationery,5,38.0,0.05,11.37,South,Customer_185
+ORD0590,2025-10-29,Pen Set,Stationery,3,15.3,0.15,3.19,West,Customer_177
+ORD0591,2025-12-10,Notebook,Stationery,3,20.4,0.15,4.8,South,Customer_052
+ORD0592,2025-01-11,Office Chair,Furniture,1,180.0,0.0,68.72,North,Customer_250
+ORD0593,2025-03-03,Blender,Appliances,4,280.0,0.0,106.1,North,Customer_045
+ORD0594,2025-11-29,Laptop,Electronics,2,1170.0,0.1,328.33,North,Customer_081
+ORD0595,2025-08-14,Notebook,Stationery,4,30.4,0.05,10.8,North,Customer_152
+ORD0596,2025-06-02,Notebook,Stationery,2,16.0,0.0,3.1,East,Customer_174
+ORD0597,2025-07-18,Backpack,Accessories,3,105.0,0.0,21.5,East,Customer_229
+ORD0598,2025-02-21,Headphones,Electronics,1,72.0,0.1,18.74,East,Customer_002
+ORD0599,2025-09-17,Backpack,Accessories,2,66.5,0.05,17.28,North,Customer_096
+ORD0600,2025-02-28,Laptop,Electronics,2,1235.0,0.05,279.8,North,Customer_171
+ORD0601,2025-03-13,Laptop,Electronics,5,2925.0,0.1,1280.35,North,Customer_168
+ORD0602,2025-05-28,Keyboard,Electronics,3,121.5,0.1,24.8,South,Customer_108
+ORD0603,2025-12-15,Backpack,Accessories,5,175.0,0.0,77.1,North,Customer_057
+ORD0604,2025-03-04,Desk,Furniture,4,748.0,0.15,135.37,West,Customer_227
+ORD0605,2025-11-06,Coffee Maker,Appliances,3,270.75,0.05,104.48,East,Customer_140
+ORD0606,2025-08-31,Headphones,Electronics,1,72.0,0.1,14.61,West,Customer_072
+ORD0607,2025-11-26,Laptop,Electronics,3,1950.0,0.0,677.56,West,Customer_042
+ORD0608,2025-04-17,Keyboard,Electronics,3,121.5,0.1,50.56,North,Customer_225
+ORD0609,2025-08-14,Blender,Appliances,2,126.0,0.1,37.45,East,Customer_056
+ORD0610,2025-11-09,Backpack,Accessories,2,70.0,0.0,17.34,East,Customer_054
+ORD0611,2025-08-06,Headphones,Electronics,1,80.0,0.0,26.96,West,Customer_049
+ORD0612,2025-08-29,Blender,Appliances,5,280.0,0.2,75.51,East,Customer_103
+ORD0613,2025-09-16,Backpack,Accessories,4,133.0,0.05,36.39,West,Customer_230
+ORD0614,2025-09-19,Notebook,Stationery,4,27.2,0.15,5.28,East,Customer_244
+ORD0615,2025-01-05,Blender,Appliances,4,266.0,0.05,54.13,West,Customer_058
+ORD0616,2025-09-18,Keyboard,Electronics,5,225.0,0.0,57.75,North,Customer_228
+ORD0617,2025-02-23,Headphones,Electronics,4,256.0,0.2,93.64,East,Customer_238
+ORD0618,2025-02-16,Water Bottle,Accessories,3,45.9,0.15,19.55,West,Customer_040
+ORD0619,2025-08-03,Office Chair,Furniture,1,153.0,0.15,61.18,West,Customer_114
+ORD0620,2025-06-26,Office Chair,Furniture,4,720.0,0.0,291.95,East,Customer_144
+ORD0621,2025-01-09,Headphones,Electronics,4,320.0,0.0,114.5,North,Customer_025
+ORD0622,2025-04-09,Blender,Appliances,2,140.0,0.0,62.81,South,Customer_234
+ORD0623,2025-01-20,Backpack,Accessories,1,31.5,0.1,7.76,South,Customer_211
+ORD0624,2025-08-29,Keyboard,Electronics,3,135.0,0.0,56.57,East,Customer_208
+ORD0625,2025-03-02,Coffee Maker,Appliances,1,95.0,0.0,37.3,North,Customer_044
+ORD0626,2025-06-27,Office Chair,Furniture,2,324.0,0.1,70.91,South,Customer_084
+ORD0627,2025-12-04,Keyboard,Electronics,4,153.0,0.15,55.88,East,Customer_112
+ORD0628,2025-03-03,Office Chair,Furniture,1,171.0,0.05,43.26,East,Customer_122
+ORD0629,2025-05-25,Notebook,Stationery,5,38.0,0.05,8.57,South,Customer_213
+ORD0630,2025-08-04,Backpack,Accessories,5,166.25,0.05,61.89,East,Customer_250
+ORD0631,2025-01-03,Notebook,Stationery,2,16.0,0.0,4.03,North,Customer_021
+ORD0632,2025-06-09,Office Chair,Furniture,1,171.0,0.05,60.55,East,Customer_112
+ORD0633,2025-08-15,Water Bottle,Accessories,4,64.8,0.1,17.64,South,Customer_149
+ORD0634,2025-09-26,Water Bottle,Accessories,4,61.2,0.15,18.9,West,Customer_195
+ORD0635,2025-04-30,Notebook,Stationery,2,15.2,0.05,2.97,West,Customer_247
+ORD0636,2025-03-30,Water Bottle,Accessories,3,45.9,0.15,19.36,North,Customer_181
+ORD0637,2025-11-25,Office Chair,Furniture,5,900.0,0.0,166.72,North,Customer_197
+ORD0638,2025-03-09,Headphones,Electronics,1,68.0,0.15,16.21,West,Customer_188
+ORD0639,2025-12-23,Notebook,Stationery,3,21.6,0.1,6.62,West,Customer_167
+ORD0640,2025-04-08,Coffee Maker,Appliances,2,171.0,0.1,42.41,West,Customer_189
+ORD0641,2025-09-24,Coffee Maker,Appliances,5,403.75,0.15,74.47,North,Customer_103
+ORD0642,2025-04-15,Smartphone,Electronics,2,798.0,0.05,284.22,East,Customer_031
+ORD0643,2025-11-19,Blender,Appliances,4,280.0,0.0,86.42,South,Customer_040
+ORD0644,2025-05-03,Backpack,Accessories,5,157.5,0.1,60.12,East,Customer_234
+ORD0645,2025-01-29,Water Bottle,Accessories,2,30.6,0.15,6.99,South,Customer_099
+ORD0646,2025-05-17,Water Bottle,Accessories,5,81.0,0.1,32.99,North,Customer_017
+ORD0647,2025-07-14,Blender,Appliances,2,140.0,0.0,31.45,West,Customer_078
+ORD0648,2025-08-14,Laptop,Electronics,5,2762.5,0.15,1078.11,East,Customer_072
+ORD0649,2025-11-28,Desk,Furniture,5,1045.0,0.05,255.28,North,Customer_241
+ORD0650,2025-06-19,Notebook,Stationery,5,40.0,0.0,17.82,North,Customer_214
+ORD0651,2025-01-09,Pen Set,Stationery,2,10.8,0.1,3.31,South,Customer_047
+ORD0652,2025-02-09,Water Bottle,Accessories,5,90.0,0.0,34.43,East,Customer_192
+ORD0653,2025-01-25,Backpack,Accessories,2,56.0,0.2,16.7,South,Customer_206
+ORD0654,2025-09-18,Smartphone,Electronics,5,2100.0,0.0,809.41,East,Customer_019
+ORD0655,2025-08-14,Coffee Maker,Appliances,3,285.0,0.0,74.9,East,Customer_147
+ORD0656,2025-05-04,Water Bottle,Accessories,4,68.4,0.05,23.33,West,Customer_044
+ORD0657,2025-02-07,Smartphone,Electronics,5,1995.0,0.05,413.36,South,Customer_065
+ORD0658,2025-11-24,Office Chair,Furniture,3,513.0,0.05,173.62,South,Customer_128
+ORD0659,2025-09-08,Office Chair,Furniture,5,900.0,0.0,308.95,West,Customer_040
+ORD0660,2025-06-25,Desk,Furniture,3,660.0,0.0,135.33,West,Customer_173
+ORD0661,2025-03-31,Headphones,Electronics,2,160.0,0.0,34.01,East,Customer_003
+ORD0662,2025-02-06,Pen Set,Stationery,3,18.0,0.0,6.58,South,Customer_008
+ORD0663,2025-11-12,Laptop,Electronics,4,2210.0,0.15,615.35,North,Customer_208
+ORD0664,2025-06-25,Desk,Furniture,3,660.0,0.0,240.9,South,Customer_197
+ORD0665,2025-10-11,Keyboard,Electronics,5,213.75,0.05,53.97,East,Customer_126
+ORD0666,2025-03-22,Laptop,Electronics,5,2925.0,0.1,1309.89,West,Customer_122
+ORD0667,2025-04-24,Notebook,Stationery,5,38.0,0.05,13.21,East,Customer_006
+ORD0668,2025-02-09,Backpack,Accessories,2,59.5,0.15,19.0,West,Customer_201
+ORD0669,2025-10-28,Keyboard,Electronics,5,191.25,0.15,74.95,West,Customer_123
+ORD0670,2025-08-12,Keyboard,Electronics,3,114.75,0.15,29.55,West,Customer_132
+ORD0671,2025-11-14,Desk,Furniture,4,880.0,0.0,345.89,West,Customer_214
+ORD0672,2025-12-15,Blender,Appliances,3,178.5,0.15,61.04,West,Customer_247
+ORD0673,2025-04-25,Headphones,Electronics,3,228.0,0.05,54.57,North,Customer_060
+ORD0674,2025-07-05,Blender,Appliances,4,252.0,0.1,66.59,North,Customer_233
+ORD0675,2025-11-19,Desk,Furniture,1,220.0,0.0,62.01,East,Customer_069
+ORD0676,2025-02-25,Notebook,Stationery,4,30.4,0.05,10.26,West,Customer_226
+ORD0677,2025-02-09,Coffee Maker,Appliances,5,451.25,0.05,149.18,South,Customer_206
+ORD0678,2025-12-20,Water Bottle,Accessories,2,36.0,0.0,12.38,East,Customer_127
+ORD0679,2025-02-09,Water Bottle,Accessories,1,18.0,0.0,7.32,West,Customer_226
+ORD0680,2025-12-13,Headphones,Electronics,2,160.0,0.0,70.98,North,Customer_214
+ORD0681,2025-08-25,Notebook,Stationery,5,40.0,0.0,15.14,South,Customer_064
+ORD0682,2025-10-16,Headphones,Electronics,2,136.0,0.15,45.79,South,Customer_075
+ORD0683,2025-09-19,Smartphone,Electronics,1,420.0,0.0,91.71,East,Customer_090
+ORD0684,2025-08-04,Blender,Appliances,1,63.0,0.1,23.14,West,Customer_042
+ORD0685,2025-05-27,Water Bottle,Accessories,4,68.4,0.05,20.32,South,Customer_130
+ORD0686,2025-12-02,Keyboard,Electronics,2,90.0,0.0,23.26,East,Customer_072
+ORD0687,2025-06-17,Blender,Appliances,4,266.0,0.05,59.92,North,Customer_063
+ORD0688,2025-04-02,Pen Set,Stationery,5,30.0,0.0,11.4,West,Customer_069
+ORD0689,2025-12-19,Backpack,Accessories,2,70.0,0.0,22.99,North,Customer_175
+ORD0690,2025-02-28,Notebook,Stationery,4,32.0,0.0,11.98,South,Customer_202
+ORD0691,2025-02-28,Laptop,Electronics,5,2762.5,0.15,676.94,North,Customer_195
+ORD0692,2025-10-31,Headphones,Electronics,4,288.0,0.1,86.62,North,Customer_106
+ORD0693,2025-06-18,Blender,Appliances,5,297.5,0.15,72.82,West,Customer_029
+ORD0694,2025-09-26,Backpack,Accessories,4,126.0,0.1,44.91,South,Customer_150
+ORD0695,2025-12-29,Blender,Appliances,2,140.0,0.0,61.69,North,Customer_019
+ORD0696,2025-02-14,Laptop,Electronics,2,1300.0,0.0,359.83,North,Customer_100
+ORD0697,2025-12-11,Backpack,Accessories,4,119.0,0.15,44.0,East,Customer_243
+ORD0698,2025-06-30,Pen Set,Stationery,3,16.2,0.1,3.46,East,Customer_185
+ORD0699,2025-06-19,Laptop,Electronics,4,2340.0,0.1,532.18,South,Customer_005
+ORD0700,2025-12-22,Desk,Furniture,4,792.0,0.1,241.96,South,Customer_186
+ORD0701,2025-07-10,Office Chair,Furniture,4,720.0,0.0,308.21,South,Customer_137
+ORD0702,2025-06-04,Desk,Furniture,2,418.0,0.05,174.86,South,Customer_222
+ORD0703,2025-07-07,Water Bottle,Accessories,3,51.3,0.05,11.09,East,Customer_095
+ORD0704,2025-01-07,Blender,Appliances,5,315.0,0.1,104.81,South,Customer_130
+ORD0705,2025-05-13,Office Chair,Furniture,2,360.0,0.0,107.16,West,Customer_016
+ORD0706,2025-08-23,Desk,Furniture,5,1045.0,0.05,391.55,East,Customer_119
+ORD0707,2025-02-14,Office Chair,Furniture,5,810.0,0.1,360.96,South,Customer_140
+ORD0708,2025-11-10,Coffee Maker,Appliances,1,80.75,0.15,14.71,North,Customer_047
+ORD0709,2025-09-06,Blender,Appliances,4,252.0,0.1,59.55,South,Customer_024
+ORD0710,2025-01-31,Office Chair,Furniture,4,720.0,0.0,299.51,West,Customer_050
+ORD0711,2025-01-23,Keyboard,Electronics,3,108.0,0.2,44.66,East,Customer_234
+ORD0712,2025-06-09,Headphones,Electronics,3,228.0,0.05,65.47,West,Customer_130
+ORD0713,2025-12-29,Headphones,Electronics,4,320.0,0.0,111.33,West,Customer_025
+ORD0714,2025-06-07,Keyboard,Electronics,5,213.75,0.05,41.76,North,Customer_077
+ORD0715,2025-02-08,Backpack,Accessories,1,31.5,0.1,12.04,South,Customer_208
+ORD0716,2025-03-23,Smartphone,Electronics,5,1890.0,0.1,417.03,East,Customer_027
+ORD0717,2025-12-22,Backpack,Accessories,1,28.0,0.2,11.21,North,Customer_066
+ORD0718,2025-09-15,Laptop,Electronics,4,2600.0,0.0,843.33,North,Customer_010
+ORD0719,2025-07-25,Laptop,Electronics,1,650.0,0.0,287.61,West,Customer_066
+ORD0720,2025-03-18,Office Chair,Furniture,1,162.0,0.1,41.22,South,Customer_155
+ORD0721,2025-01-12,Desk,Furniture,2,396.0,0.1,74.99,North,Customer_015
+ORD0722,2025-10-22,Desk,Furniture,4,836.0,0.05,338.75,East,Customer_024
+ORD0723,2025-08-12,Headphones,Electronics,5,400.0,0.0,170.29,South,Customer_216
+ORD0724,2025-01-13,Notebook,Stationery,2,13.6,0.15,4.63,West,Customer_198
+ORD0725,2025-02-15,Backpack,Accessories,4,112.0,0.2,28.42,East,Customer_080
+ORD0726,2025-06-04,Coffee Maker,Appliances,5,403.75,0.15,95.33,North,Customer_173
+ORD0727,2025-04-23,Blender,Appliances,4,252.0,0.1,73.86,East,Customer_224
+ORD0728,2025-08-21,Water Bottle,Accessories,5,90.0,0.0,35.21,West,Customer_149
+ORD0729,2025-01-17,Pen Set,Stationery,3,17.1,0.05,7.62,South,Customer_140
+ORD0730,2025-12-26,Desk,Furniture,1,198.0,0.1,59.35,East,Customer_046
+ORD0731,2025-08-11,Blender,Appliances,4,238.0,0.15,77.5,West,Customer_098
+ORD0732,2025-12-20,Pen Set,Stationery,5,30.0,0.0,10.24,West,Customer_123
+ORD0733,2025-07-07,Blender,Appliances,3,210.0,0.0,54.12,North,Customer_220
+ORD0734,2025-12-10,Office Chair,Furniture,3,540.0,0.0,229.57,West,Customer_168
+ORD0735,2025-12-31,Pen Set,Stationery,5,24.0,0.2,7.13,North,Customer_029
+ORD0736,2025-06-12,Water Bottle,Accessories,1,17.1,0.05,4.62,North,Customer_219
+ORD0737,2025-11-22,Blender,Appliances,1,66.5,0.05,21.31,West,Customer_087
+ORD0738,2025-03-15,Keyboard,Electronics,3,114.75,0.15,21.37,East,Customer_157
+ORD0739,2025-08-21,Water Bottle,Accessories,2,36.0,0.0,7.54,East,Customer_193
+ORD0740,2025-08-12,Pen Set,Stationery,2,11.4,0.05,4.15,South,Customer_157
+ORD0741,2025-11-15,Water Bottle,Accessories,4,64.8,0.1,23.64,East,Customer_161
+ORD0742,2025-03-01,Blender,Appliances,3,189.0,0.1,51.03,West,Customer_204
+ORD0743,2025-12-01,Smartphone,Electronics,4,1512.0,0.1,372.8,West,Customer_243
+ORD0744,2025-08-10,Blender,Appliances,3,189.0,0.1,53.45,North,Customer_141
+ORD0745,2025-02-06,Blender,Appliances,4,252.0,0.1,92.48,East,Customer_181
+ORD0746,2025-10-05,Office Chair,Furniture,5,765.0,0.15,303.72,West,Customer_200
+ORD0747,2025-07-15,Backpack,Accessories,2,66.5,0.05,24.86,East,Customer_043
+ORD0748,2025-12-18,Keyboard,Electronics,5,213.75,0.05,91.22,East,Customer_240
+ORD0749,2025-08-30,Coffee Maker,Appliances,3,270.75,0.05,82.04,South,Customer_011
+ORD0750,2025-11-20,Desk,Furniture,2,440.0,0.0,87.21,South,Customer_171
+ORD0751,2025-08-07,Laptop,Electronics,3,1755.0,0.1,670.19,South,Customer_113
+ORD0752,2025-07-11,Backpack,Accessories,2,70.0,0.0,13.03,West,Customer_187
+ORD0753,2025-01-17,Laptop,Electronics,4,2340.0,0.1,822.51,East,Customer_103
+ORD0754,2025-01-12,Office Chair,Furniture,5,720.0,0.2,187.84,South,Customer_110
+ORD0755,2025-07-12,Keyboard,Electronics,4,171.0,0.05,34.87,South,Customer_053
+ORD0756,2025-01-22,Blender,Appliances,1,56.0,0.2,12.6,South,Customer_185
+ORD0757,2025-04-30,Headphones,Electronics,4,288.0,0.1,98.81,North,Customer_007
+ORD0758,2025-07-29,Desk,Furniture,2,418.0,0.05,82.61,East,Customer_173
+ORD0759,2025-11-02,Smartphone,Electronics,2,798.0,0.05,150.25,South,Customer_153
+ORD0760,2025-09-27,Headphones,Electronics,5,400.0,0.0,125.36,South,Customer_035
+ORD0761,2025-07-11,Office Chair,Furniture,4,576.0,0.2,188.95,South,Customer_244
+ORD0762,2025-06-24,Backpack,Accessories,5,148.75,0.15,48.78,North,Customer_179
+ORD0763,2025-10-12,Smartphone,Electronics,2,756.0,0.1,214.37,South,Customer_244
+ORD0764,2025-07-23,Water Bottle,Accessories,2,36.0,0.0,8.29,South,Customer_007
+ORD0765,2025-06-13,Pen Set,Stationery,1,4.8,0.2,1.96,South,Customer_185
+ORD0766,2025-09-08,Smartphone,Electronics,5,2100.0,0.0,452.75,North,Customer_001
+ORD0767,2025-08-15,Coffee Maker,Appliances,4,361.0,0.05,146.6,North,Customer_132
+ORD0768,2025-01-07,Office Chair,Furniture,3,486.0,0.1,190.5,East,Customer_222
+ORD0769,2025-01-29,Notebook,Stationery,2,13.6,0.15,4.0,North,Customer_152
+ORD0770,2025-02-02,Pen Set,Stationery,3,18.0,0.0,5.52,East,Customer_027
+ORD0771,2025-05-14,Laptop,Electronics,1,617.5,0.05,228.47,West,Customer_099
+ORD0772,2025-03-20,Desk,Furniture,3,627.0,0.05,181.31,North,Customer_039
+ORD0773,2025-02-27,Laptop,Electronics,2,1235.0,0.05,388.19,South,Customer_158
+ORD0774,2025-01-26,Smartphone,Electronics,3,1134.0,0.1,229.9,West,Customer_018
+ORD0775,2025-08-14,Laptop,Electronics,2,1300.0,0.0,254.75,North,Customer_127
+ORD0776,2025-10-12,Coffee Maker,Appliances,2,152.0,0.2,55.03,South,Customer_070
+ORD0777,2025-01-04,Office Chair,Furniture,4,720.0,0.0,245.19,North,Customer_146
+ORD0778,2025-04-09,Water Bottle,Accessories,5,90.0,0.0,18.75,South,Customer_229
+ORD0779,2025-02-08,Backpack,Accessories,4,112.0,0.2,49.73,North,Customer_246
+ORD0780,2025-09-28,Desk,Furniture,5,1100.0,0.0,427.67,East,Customer_190
+ORD0781,2025-10-12,Coffee Maker,Appliances,5,451.25,0.05,124.6,North,Customer_172
+ORD0782,2025-06-06,Coffee Maker,Appliances,2,180.5,0.05,37.25,West,Customer_166
+ORD0783,2025-03-16,Laptop,Electronics,5,2762.5,0.15,620.04,East,Customer_122
+ORD0784,2025-10-15,Laptop,Electronics,3,1657.5,0.15,482.73,North,Customer_098
+ORD0785,2025-05-10,Smartphone,Electronics,5,2100.0,0.0,821.3,East,Customer_134
+ORD0786,2025-06-24,Backpack,Accessories,2,63.0,0.1,18.17,East,Customer_144
+ORD0787,2025-03-25,Headphones,Electronics,4,304.0,0.05,135.62,North,Customer_009
+ORD0788,2025-01-22,Laptop,Electronics,2,1300.0,0.0,564.08,East,Customer_197
+ORD0789,2025-01-27,Office Chair,Furniture,2,360.0,0.0,80.62,East,Customer_039
+ORD0790,2025-07-14,Notebook,Stationery,2,16.0,0.0,5.29,East,Customer_131
+ORD0791,2025-12-03,Desk,Furniture,3,594.0,0.1,228.14,East,Customer_006
+ORD0792,2025-08-24,Blender,Appliances,4,266.0,0.05,82.95,East,Customer_067
+ORD0793,2025-04-02,Laptop,Electronics,2,1300.0,0.0,407.5,North,Customer_195
+ORD0794,2025-01-21,Office Chair,Furniture,5,855.0,0.05,264.6,East,Customer_240
+ORD0795,2025-10-30,Office Chair,Furniture,1,171.0,0.05,32.64,North,Customer_071
+ORD0796,2025-12-23,Desk,Furniture,2,440.0,0.0,133.7,North,Customer_172
+ORD0797,2025-03-25,Headphones,Electronics,1,80.0,0.0,23.27,West,Customer_184
+ORD0798,2025-09-19,Office Chair,Furniture,1,180.0,0.0,72.74,North,Customer_188
+ORD0799,2025-05-27,Notebook,Stationery,2,14.4,0.1,3.83,West,Customer_121
+ORD0800,2025-09-14,Office Chair,Furniture,3,486.0,0.1,123.07,North,Customer_018
+ORD0801,2025-02-27,Office Chair,Furniture,5,900.0,0.0,335.53,East,Customer_188
+ORD0802,2025-01-15,Office Chair,Furniture,1,180.0,0.0,64.91,West,Customer_111
+ORD0803,2025-06-11,Water Bottle,Accessories,1,17.1,0.05,7.58,North,Customer_068
+ORD0804,2025-06-12,Water Bottle,Accessories,1,18.0,0.0,3.45,West,Customer_006
+ORD0805,2025-11-16,Headphones,Electronics,5,400.0,0.0,169.53,South,Customer_082
+ORD0806,2025-10-08,Laptop,Electronics,2,1170.0,0.1,353.73,South,Customer_175
+ORD0807,2025-10-07,Office Chair,Furniture,4,720.0,0.0,269.45,North,Customer_183
+ORD0808,2025-01-12,Backpack,Accessories,3,89.25,0.15,32.33,South,Customer_238
+ORD0809,2025-10-01,Laptop,Electronics,5,3250.0,0.0,1112.09,East,Customer_171
+ORD0810,2025-09-28,Headphones,Electronics,3,240.0,0.0,60.64,West,Customer_188
+ORD0811,2025-07-27,Keyboard,Electronics,3,128.25,0.05,39.64,West,Customer_126
+ORD0812,2025-01-27,Laptop,Electronics,1,520.0,0.2,109.02,East,Customer_227
+ORD0813,2025-03-13,Laptop,Electronics,5,2925.0,0.1,867.24,South,Customer_016
+ORD0814,2025-03-01,Pen Set,Stationery,4,21.6,0.1,7.41,South,Customer_072
+ORD0815,2025-05-25,Smartphone,Electronics,4,1512.0,0.1,446.97,South,Customer_232
+ORD0816,2025-04-03,Blender,Appliances,5,280.0,0.2,110.25,East,Customer_115
+ORD0817,2025-11-05,Pen Set,Stationery,3,16.2,0.1,4.71,North,Customer_235
+ORD0818,2025-01-08,Notebook,Stationery,2,15.2,0.05,6.18,North,Customer_103
+ORD0819,2025-03-20,Water Bottle,Accessories,3,51.3,0.05,20.17,East,Customer_047
+ORD0820,2025-01-27,Water Bottle,Accessories,3,51.3,0.05,12.28,West,Customer_091
+ORD0821,2025-06-23,Smartphone,Electronics,3,1134.0,0.1,336.58,East,Customer_021
+ORD0822,2025-02-19,Desk,Furniture,2,418.0,0.05,173.37,North,Customer_087
+ORD0823,2025-07-18,Desk,Furniture,4,880.0,0.0,296.42,North,Customer_028
+ORD0824,2025-12-15,Headphones,Electronics,1,80.0,0.0,29.11,North,Customer_134
+ORD0825,2025-06-30,Coffee Maker,Appliances,3,285.0,0.0,71.72,North,Customer_075
+ORD0826,2025-01-24,Smartphone,Electronics,2,714.0,0.15,287.68,East,Customer_225
+ORD0827,2025-11-12,Blender,Appliances,3,189.0,0.1,56.96,North,Customer_088
+ORD0828,2025-02-15,Laptop,Electronics,5,3250.0,0.0,899.07,North,Customer_173
+ORD0829,2025-01-15,Desk,Furniture,1,187.0,0.15,55.01,North,Customer_144
+ORD0830,2025-06-02,Blender,Appliances,2,126.0,0.1,29.2,North,Customer_016
+ORD0831,2025-08-10,Office Chair,Furniture,3,540.0,0.0,195.26,North,Customer_162
+ORD0832,2025-07-25,Coffee Maker,Appliances,4,342.0,0.1,118.37,North,Customer_125
+ORD0833,2025-09-30,Backpack,Accessories,5,166.25,0.05,55.67,West,Customer_105
+ORD0834,2025-08-24,Laptop,Electronics,3,1950.0,0.0,787.03,South,Customer_249
+ORD0835,2025-12-06,Notebook,Stationery,4,30.4,0.05,13.56,North,Customer_073
+ORD0836,2025-08-16,Office Chair,Furniture,4,648.0,0.1,174.57,North,Customer_154
+ORD0837,2025-01-09,Office Chair,Furniture,4,720.0,0.0,259.31,North,Customer_052
+ORD0838,2025-06-15,Smartphone,Electronics,5,1995.0,0.05,593.63,South,Customer_111
+ORD0839,2025-11-15,Coffee Maker,Appliances,2,161.5,0.15,71.85,North,Customer_074
+ORD0840,2025-08-02,Headphones,Electronics,5,400.0,0.0,84.99,West,Customer_191
+ORD0841,2025-04-27,Notebook,Stationery,1,8.0,0.0,3.6,North,Customer_042
+ORD0842,2025-12-10,Desk,Furniture,5,1100.0,0.0,371.37,North,Customer_074
+ORD0843,2025-03-13,Blender,Appliances,4,252.0,0.1,61.69,South,Customer_246
+ORD0844,2025-03-05,Smartphone,Electronics,4,1680.0,0.0,313.03,East,Customer_085
+ORD0845,2025-07-24,Desk,Furniture,5,1100.0,0.0,262.78,East,Customer_223
+ORD0846,2025-07-28,Smartphone,Electronics,1,420.0,0.0,151.74,East,Customer_209
+ORD0847,2025-03-13,Smartphone,Electronics,5,1890.0,0.1,478.33,East,Customer_220
+ORD0848,2025-10-04,Smartphone,Electronics,2,756.0,0.1,265.3,East,Customer_082
+ORD0849,2025-10-01,Coffee Maker,Appliances,3,256.5,0.1,63.82,East,Customer_214
+ORD0850,2025-11-16,Headphones,Electronics,3,240.0,0.0,74.08,South,Customer_144
+ORD0851,2025-12-04,Smartphone,Electronics,1,399.0,0.05,98.61,East,Customer_035
+ORD0852,2025-04-05,Keyboard,Electronics,1,40.5,0.1,11.21,South,Customer_211
+ORD0853,2025-06-15,Backpack,Accessories,1,35.0,0.0,11.16,West,Customer_179
+ORD0854,2025-02-01,Desk,Furniture,2,440.0,0.0,101.91,South,Customer_017
+ORD0855,2025-01-11,Laptop,Electronics,5,2762.5,0.15,603.74,South,Customer_036
+ORD0856,2025-10-28,Pen Set,Stationery,1,5.1,0.15,2.16,South,Customer_029
+ORD0857,2025-08-05,Blender,Appliances,1,70.0,0.0,18.85,East,Customer_026
+ORD0858,2025-10-16,Notebook,Stationery,3,24.0,0.0,10.39,East,Customer_166
+ORD0859,2025-04-12,Water Bottle,Accessories,5,90.0,0.0,17.36,North,Customer_054
+ORD0860,2025-09-24,Headphones,Electronics,3,204.0,0.15,39.71,West,Customer_214
+ORD0861,2025-08-02,Laptop,Electronics,3,1657.5,0.15,304.36,North,Customer_191
+ORD0862,2025-06-28,Office Chair,Furniture,4,648.0,0.1,179.91,North,Customer_104
+ORD0863,2025-03-29,Keyboard,Electronics,3,108.0,0.2,42.25,East,Customer_172
+ORD0864,2025-02-10,Water Bottle,Accessories,1,15.3,0.15,4.09,North,Customer_178
+ORD0865,2025-03-17,Pen Set,Stationery,4,22.8,0.05,8.36,North,Customer_227
+ORD0866,2025-02-15,Laptop,Electronics,5,2600.0,0.2,515.39,East,Customer_190
+ORD0867,2025-06-09,Water Bottle,Accessories,3,45.9,0.15,12.34,North,Customer_061
+ORD0868,2025-03-21,Laptop,Electronics,1,650.0,0.0,268.06,South,Customer_050
+ORD0869,2025-11-06,Blender,Appliances,2,140.0,0.0,26.66,East,Customer_050
+ORD0870,2025-03-27,Keyboard,Electronics,4,180.0,0.0,47.21,South,Customer_047
+ORD0871,2025-04-02,Pen Set,Stationery,5,30.0,0.0,7.22,West,Customer_189
+ORD0872,2025-05-28,Office Chair,Furniture,4,684.0,0.05,127.59,South,Customer_079
+ORD0873,2025-06-10,Smartphone,Electronics,4,1596.0,0.05,644.26,South,Customer_246
+ORD0874,2025-07-21,Desk,Furniture,5,1100.0,0.0,458.8,North,Customer_038
+ORD0875,2025-08-30,Office Chair,Furniture,3,540.0,0.0,232.3,South,Customer_089
+ORD0876,2025-12-19,Smartphone,Electronics,5,1995.0,0.05,676.52,South,Customer_035
+ORD0877,2025-01-02,Coffee Maker,Appliances,5,403.75,0.15,110.97,North,Customer_171
+ORD0878,2025-08-13,Coffee Maker,Appliances,1,95.0,0.0,41.57,West,Customer_085
+ORD0879,2025-10-16,Coffee Maker,Appliances,2,171.0,0.1,62.56,North,Customer_069
+ORD0880,2025-08-21,Headphones,Electronics,5,340.0,0.15,121.33,North,Customer_165
+ORD0881,2025-03-18,Backpack,Accessories,1,33.25,0.05,12.99,North,Customer_107
+ORD0882,2025-04-26,Notebook,Stationery,4,30.4,0.05,11.37,South,Customer_183
+ORD0883,2025-06-03,Notebook,Stationery,5,40.0,0.0,17.27,South,Customer_071
+ORD0884,2025-04-13,Coffee Maker,Appliances,1,95.0,0.0,24.65,West,Customer_004
+ORD0885,2025-07-13,Desk,Furniture,5,1100.0,0.0,383.68,West,Customer_161
+ORD0886,2025-06-15,Pen Set,Stationery,4,24.0,0.0,5.94,West,Customer_070
+ORD0887,2025-12-25,Keyboard,Electronics,2,90.0,0.0,35.89,West,Customer_113
+ORD0888,2025-03-31,Pen Set,Stationery,5,30.0,0.0,9.84,North,Customer_229
+ORD0889,2025-06-23,Keyboard,Electronics,3,121.5,0.1,37.98,East,Customer_146
+ORD0890,2025-05-02,Pen Set,Stationery,3,18.0,0.0,5.5,West,Customer_067
+ORD0891,2025-05-23,Backpack,Accessories,2,56.0,0.2,13.79,South,Customer_250
+ORD0892,2025-04-16,Headphones,Electronics,1,68.0,0.15,23.28,South,Customer_107
+ORD0893,2025-11-01,Headphones,Electronics,5,360.0,0.1,128.41,East,Customer_175
+ORD0894,2025-12-26,Coffee Maker,Appliances,4,304.0,0.2,126.8,South,Customer_128
+ORD0895,2025-11-13,Smartphone,Electronics,4,1428.0,0.15,642.37,North,Customer_182
+ORD0896,2025-05-03,Water Bottle,Accessories,1,18.0,0.0,5.49,East,Customer_083
+ORD0897,2025-01-09,Headphones,Electronics,1,80.0,0.0,26.98,South,Customer_221
+ORD0898,2025-09-19,Headphones,Electronics,3,204.0,0.15,64.65,North,Customer_042
+ORD0899,2025-03-14,Office Chair,Furniture,2,306.0,0.15,109.67,South,Customer_247
+ORD0900,2025-12-25,Office Chair,Furniture,2,360.0,0.0,130.86,North,Customer_207
+ORD0901,2025-08-11,Smartphone,Electronics,3,1134.0,0.1,472.38,West,Customer_226
+ORD0902,2025-02-10,Blender,Appliances,3,189.0,0.1,82.87,North,Customer_221
+ORD0903,2025-07-23,Water Bottle,Accessories,5,90.0,0.0,28.92,North,Customer_181
+ORD0904,2025-09-21,Desk,Furniture,4,836.0,0.05,267.21,South,Customer_080
+ORD0905,2025-11-24,Office Chair,Furniture,4,648.0,0.1,128.05,East,Customer_017
+ORD0906,2025-06-27,Desk,Furniture,1,187.0,0.15,34.63,North,Customer_071
+ORD0907,2025-12-14,Laptop,Electronics,4,2600.0,0.0,905.31,West,Customer_206
+ORD0908,2025-11-14,Office Chair,Furniture,3,486.0,0.1,193.21,North,Customer_229
+ORD0909,2025-03-25,Backpack,Accessories,4,126.0,0.1,31.54,West,Customer_129
+ORD0910,2025-11-14,Blender,Appliances,5,332.5,0.05,78.42,South,Customer_045
+ORD0911,2025-04-21,Water Bottle,Accessories,1,18.0,0.0,6.77,East,Customer_079
+ORD0912,2025-09-08,Smartphone,Electronics,4,1344.0,0.2,338.19,West,Customer_109
+ORD0913,2025-01-07,Laptop,Electronics,3,1657.5,0.15,682.68,East,Customer_122
+ORD0914,2025-03-25,Water Bottle,Accessories,1,17.1,0.05,4.83,West,Customer_078
+ORD0915,2025-07-27,Coffee Maker,Appliances,5,475.0,0.0,133.25,East,Customer_157
+ORD0916,2025-11-10,Backpack,Accessories,2,66.5,0.05,20.39,East,Customer_003
+ORD0917,2025-01-22,Water Bottle,Accessories,2,32.4,0.1,7.51,East,Customer_105
+ORD0918,2025-01-03,Backpack,Accessories,1,33.25,0.05,8.93,South,Customer_103
+ORD0919,2025-05-07,Backpack,Accessories,2,70.0,0.0,20.23,West,Customer_149
+ORD0920,2025-10-24,Desk,Furniture,4,880.0,0.0,349.27,East,Customer_239
+ORD0921,2025-07-07,Pen Set,Stationery,2,11.4,0.05,2.26,West,Customer_041
+ORD0922,2025-12-28,Coffee Maker,Appliances,3,256.5,0.1,102.05,East,Customer_242
+ORD0923,2025-01-14,Laptop,Electronics,2,1300.0,0.0,546.44,East,Customer_013
+ORD0924,2025-01-12,Water Bottle,Accessories,1,16.2,0.1,7.18,East,Customer_218
+ORD0925,2025-03-28,Keyboard,Electronics,1,38.25,0.15,9.72,West,Customer_171
+ORD0926,2025-01-12,Laptop,Electronics,5,3087.5,0.05,1322.2,West,Customer_110
+ORD0927,2025-01-25,Pen Set,Stationery,1,6.0,0.0,1.22,South,Customer_096
+ORD0928,2025-10-28,Laptop,Electronics,1,650.0,0.0,149.94,West,Customer_081
+ORD0929,2025-08-31,Headphones,Electronics,1,80.0,0.0,15.14,West,Customer_186
+ORD0930,2025-05-02,Keyboard,Electronics,3,135.0,0.0,44.57,North,Customer_152
+ORD0931,2025-05-27,Pen Set,Stationery,2,11.4,0.05,4.53,West,Customer_212
+ORD0932,2025-02-24,Desk,Furniture,5,1045.0,0.05,413.46,South,Customer_177
+ORD0933,2025-08-26,Water Bottle,Accessories,5,90.0,0.0,17.36,West,Customer_120
+ORD0934,2025-12-22,Blender,Appliances,3,210.0,0.0,76.69,East,Customer_015
+ORD0935,2025-06-22,Notebook,Stationery,4,32.0,0.0,7.97,West,Customer_026
+ORD0936,2025-08-09,Pen Set,Stationery,1,5.4,0.1,2.05,North,Customer_082
+ORD0937,2025-04-29,Smartphone,Electronics,5,2100.0,0.0,424.94,East,Customer_017
+ORD0938,2025-11-05,Water Bottle,Accessories,4,64.8,0.1,14.96,East,Customer_131
+ORD0939,2025-07-02,Coffee Maker,Appliances,3,256.5,0.1,57.74,West,Customer_052
+ORD0940,2025-10-15,Pen Set,Stationery,4,20.4,0.15,5.75,South,Customer_100
+ORD0941,2025-11-03,Headphones,Electronics,5,360.0,0.1,118.65,North,Customer_010
+ORD0942,2025-10-27,Notebook,Stationery,2,15.2,0.05,4.93,South,Customer_144
+ORD0943,2025-03-23,Headphones,Electronics,4,320.0,0.0,79.25,East,Customer_154
+ORD0944,2025-07-30,Notebook,Stationery,2,15.2,0.05,4.85,North,Customer_045
+ORD0945,2025-05-30,Coffee Maker,Appliances,4,380.0,0.0,71.76,North,Customer_154
+ORD0946,2025-02-06,Blender,Appliances,3,189.0,0.1,43.94,North,Customer_140
+ORD0947,2025-12-18,Smartphone,Electronics,2,798.0,0.05,206.71,West,Customer_126
+ORD0948,2025-11-08,Water Bottle,Accessories,2,32.4,0.1,10.11,West,Customer_228
+ORD0949,2025-12-27,Desk,Furniture,2,440.0,0.0,155.47,North,Customer_023
+ORD0950,2025-02-28,Headphones,Electronics,1,68.0,0.15,20.49,West,Customer_020
+ORD0951,2025-05-11,Headphones,Electronics,3,204.0,0.15,64.68,West,Customer_066
+ORD0952,2025-07-21,Backpack,Accessories,4,133.0,0.05,48.74,West,Customer_238
+ORD0953,2025-08-31,Notebook,Stationery,5,34.0,0.15,14.2,West,Customer_180
+ORD0954,2025-02-04,Office Chair,Furniture,3,486.0,0.1,175.95,West,Customer_071
+ORD0955,2025-04-03,Blender,Appliances,3,210.0,0.0,45.19,East,Customer_101
+ORD0956,2025-07-26,Water Bottle,Accessories,3,48.6,0.1,18.27,East,Customer_122
+ORD0957,2025-12-19,Notebook,Stationery,5,36.0,0.1,11.0,East,Customer_131
+ORD0958,2025-11-28,Backpack,Accessories,5,175.0,0.0,54.27,West,Customer_149
+ORD0959,2025-11-01,Laptop,Electronics,1,617.5,0.05,134.84,West,Customer_125
+ORD0960,2025-12-16,Notebook,Stationery,3,24.0,0.0,9.08,South,Customer_140
+ORD0961,2025-08-01,Desk,Furniture,4,880.0,0.0,269.54,South,Customer_122
+ORD0962,2025-06-08,Water Bottle,Accessories,1,18.0,0.0,6.63,East,Customer_001
+ORD0963,2025-01-24,Blender,Appliances,4,280.0,0.0,112.8,South,Customer_106
+ORD0964,2025-10-20,Backpack,Accessories,5,157.5,0.1,29.63,North,Customer_019
+ORD0965,2025-01-04,Laptop,Electronics,2,1300.0,0.0,331.88,South,Customer_136
+ORD0966,2025-08-08,Keyboard,Electronics,5,202.5,0.1,57.04,East,Customer_140
+ORD0967,2025-12-30,Backpack,Accessories,1,33.25,0.05,12.45,West,Customer_053
+ORD0968,2025-01-20,Keyboard,Electronics,4,180.0,0.0,41.87,West,Customer_036
+ORD0969,2025-06-01,Water Bottle,Accessories,5,85.5,0.05,26.78,West,Customer_182
+ORD0970,2025-02-19,Headphones,Electronics,2,160.0,0.0,47.89,South,Customer_222
+ORD0971,2025-06-26,Backpack,Accessories,4,119.0,0.15,37.41,North,Customer_154
+ORD0972,2025-04-06,Smartphone,Electronics,5,1995.0,0.05,716.59,East,Customer_190
+ORD0973,2025-04-15,Keyboard,Electronics,2,90.0,0.0,25.35,South,Customer_152
+ORD0974,2025-09-07,Desk,Furniture,3,660.0,0.0,123.71,West,Customer_070
+ORD0975,2025-04-27,Smartphone,Electronics,5,2100.0,0.0,685.55,North,Customer_187
+ORD0976,2025-12-20,Pen Set,Stationery,2,12.0,0.0,5.06,West,Customer_204
+ORD0977,2025-08-16,Pen Set,Stationery,2,12.0,0.0,3.76,West,Customer_170
+ORD0978,2025-03-07,Laptop,Electronics,2,1235.0,0.05,516.0,South,Customer_057
+ORD0979,2025-12-01,Blender,Appliances,4,266.0,0.05,92.2,East,Customer_064
+ORD0980,2025-09-19,Headphones,Electronics,1,68.0,0.15,25.78,North,Customer_229
+ORD0981,2025-10-22,Water Bottle,Accessories,2,32.4,0.1,7.05,North,Customer_246
+ORD0982,2025-08-31,Backpack,Accessories,2,70.0,0.0,25.54,North,Customer_030
+ORD0983,2025-07-05,Office Chair,Furniture,4,720.0,0.0,245.42,North,Customer_139
+ORD0984,2025-09-03,Desk,Furniture,2,352.0,0.2,76.18,East,Customer_013
+ORD0985,2025-05-05,Keyboard,Electronics,1,45.0,0.0,12.59,North,Customer_094
+ORD0986,2025-09-25,Water Bottle,Accessories,3,54.0,0.0,20.43,West,Customer_065
+ORD0987,2025-05-11,Smartphone,Electronics,4,1428.0,0.15,620.92,West,Customer_018
+ORD0988,2025-08-25,Coffee Maker,Appliances,1,90.25,0.05,36.6,South,Customer_013
+ORD0989,2025-01-18,Pen Set,Stationery,3,18.0,0.0,3.96,East,Customer_186
+ORD0990,2025-02-09,Coffee Maker,Appliances,2,171.0,0.1,35.11,West,Customer_156
+ORD0991,2025-01-21,Desk,Furniture,2,418.0,0.05,120.02,South,Customer_127
+ORD0992,2025-08-13,Office Chair,Furniture,5,855.0,0.05,188.31,West,Customer_016
+ORD0993,2025-12-21,Backpack,Accessories,4,119.0,0.15,48.39,North,Customer_005
+ORD0994,2025-10-09,Laptop,Electronics,3,1657.5,0.15,466.84,North,Customer_110
+ORD0995,2025-01-08,Office Chair,Furniture,2,306.0,0.15,98.35,East,Customer_040
+ORD0996,2025-04-10,Desk,Furniture,4,792.0,0.1,292.04,West,Customer_228
+ORD0997,2025-08-28,Office Chair,Furniture,5,855.0,0.05,336.49,West,Customer_026
+ORD0998,2025-03-28,Desk,Furniture,5,1100.0,0.0,398.13,West,Customer_237
+ORD0999,2025-10-25,Desk,Furniture,5,1045.0,0.05,231.19,North,Customer_151
+ORD1000,2025-01-14,Notebook,Stationery,3,24.0,0.0,5.82,West,Customer_104
+ORD0026,2025-04-04,Office Chair,Furniture,1,144.0,0.2,35.55,North,Customer_077
+ORD0101,2025-03-03,Backpack,Accessories,1,35.0,0.0,7.87,North,Customer_213
